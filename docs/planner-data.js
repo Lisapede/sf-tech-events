@@ -12,158 +12,162 @@ const card = (
 ) => ({ title, time, venue, host, why, signal, notes, link, score, recommendation });
 
 window.plannerData = {
-  checkedAt: "November 25, 2026 at 9:07 PM PT",
-  updatedAt: "November 25, 2026",
-  windowLabel: "November 25, 2026 → December 9, 2026",
+  checkedAt: "December 7, 2026 at 4:57 AM PT",
+  updatedAt: "December 7, 2026",
+  windowLabel: "December 7, 2026 → December 21, 2026",
   featured: [
-    {
-      title: "FastMCP Meetup",
-      date: "Wed, Dec 2",
-      recommendation: "Sign up now",
-      summary: "FastMCP, LangChain, and Microsoft engineers cover MCP skills, background tasks, auth, Postgres, and multimodal apps at GitHub HQ.",
-      link: "https://luma.com/fastmcp-meetup-dec26",
-    },
-    {
-      title: "AI Tinkerers: Agent Infrastructure Night",
-      date: "Thu, Dec 3",
-      recommendation: "Sign up now",
-      summary: "A screened 40-person room goes deep on agent runtimes, orchestration, state, evals, permissions, and production reliability.",
-      link: "https://sf.aitinkerers.org/p/ai-tinkerers-san-francisco-agent-infrastructure-night",
-    },
     {
       title: "Agentic AI in the Wild: Software Factory Engineering",
       date: "Tue, Dec 8",
       recommendation: "Sign up now",
-      summary: "OpenAI, GitHub, Qodo, and Bright Data engineers go deep on agent harnesses, verification, evals, and production trust.",
+      summary: "GitHub Next, NVIDIA, Qodo, and Bright Data engineers cover agent harnesses, verification, evals, and production trust.",
       link: "https://luma.com/mobsaf60",
+    },
+    {
+      title: "Demo Night @ WorkOS (December)",
+      date: "Mon, Dec 7",
+      recommendation: "Sign up now",
+      summary: "A 400-person builder room runs live demos only, with explicit bans on slides and company pitches; the waitlist is open.",
+      link: "https://luma.com/demo-night-dec2026",
+    },
+    {
+      title: "Bay Area DSPy Meetup & Book Launch",
+      date: "Wed, Dec 16",
+      recommendation: "Sign up now",
+      summary: "DSPy practitioners from Every, Berkeley, TypeSafe, and Snowflake go deep on optimizers, evals, and production systems.",
+      link: "https://luma.com/2czukysp",
     },
   ],
   days: [
     {
-      date: "Wednesday, November 25",
-      verdict: "Open night",
-      note: "",
-      events: [],
-    },
-    {
-      date: "Thursday, November 26",
-      verdict: "A broad maker-community Thanksgiving is the best available room",
-      note: "Assembly SF is rooted in technology, robotics, wearables, and physical art, but this is a social holiday dinner rather than a technical program. It stays visible only as the day's marginal best available option.",
-      events: [
-        card("Far from Home? There's a Place for You at Our Table", "5:00 PM - 10:00 PM PT", "Assembly SF, 270 14th St", "Assembly SF and Mission Dolores Manor", "A seated Thanksgiving dinner brings together researchers, makers, designers, tech professionals, artists, and founders in Assembly SF's emerging robotics and physical-technology community.", "Assembly SF's focus on physical AI, robotics, wearables, and maker culture provides some room signal, but the program itself is intentionally social and broad.", "Two spots remained when checked. Lower-cost tiers are sold out or closed; last-minute and VIP tickets require approval. This is not a technical event and is listed only as the day's marginal best available option.", "https://luma.com/utkabko4", "6.1/10", "Not recommended - best available"),
-      ],
-    },
-    {
-      date: "Friday, November 27",
-      verdict: "Open night",
-      note: "",
-      events: [],
-    },
-    {
-      date: "Saturday, November 28",
-      verdict: "A small robotics research circle is the day's best available room",
-      note: "Saturday Robotics offers a technically focused cross-embodiment learning discussion, but the 2:00 PM start is earlier than the preferred weekend window.",
-      events: [
-        card("Robotics & World Models Reading Club 40", "2:00 PM - 5:00 PM PT; keynote starts 2:30 PM", "Assembly SF, San Francisco", "Saturday Robotics and Junfan Zhu", "Yaru Niu of Carnegie Mellon presents cross-embodiment learning, contact prediction, tactile representations, and how one manipulation skill can transfer across five robot bodies, followed by Q&A and an open paper roundtable.", "40 visible attendees, three assigned papers, a named Carnegie Mellon speaker, and a recurring research-first format provide credible technical signal.", "Registration is open and free for researchers, founders, and technical attendees. The 2:00 PM start is an hour earlier than the preferred weekend window.", "https://luma.com/vnw94wbh", "6.4/10", "Not recommended - best available"),
-      ],
-    },
-    {
-      date: "Sunday, November 29",
-      verdict: "A dense physical-AI research talk is the best available room",
-      note: "Sundae Robotics is unusually technical and well attended, but its 2:00 PM start is an hour earlier than the preferred weekend window.",
-      events: [
-        card("Sundae Robotics 12: What Scale Does Not Fix", "2:00 PM - 5:00 PM PT", "Founders, Inc. SF Lab, 2 Marina Blvd", "Sundae Robotics", "Elijah Yi Herng Ong of Devol Robots presents Interaction World Models, Riemannian sensorimotor representations, compliance learned without force supervision, and a unified world-action architecture for contact-rich manipulation.", "132 visible attendees, production-hardware demonstrations, concrete LIBERO and RoboTwin results, and a deeply technical physical-AI agenda create strong room signal.", "Registration is free with approval. The 2:00 PM start is an hour earlier than the preferred weekend window, so this is listed as the day's best available option rather than a recommended evening pick.", "https://luma.com/gcvq12da", "6.4/10", "Not recommended - best available"),
-      ],
-    },
-    {
-      date: "Monday, November 30",
-      verdict: "A compact creative-AI showcase is the clear after-work option",
-      note: "CapCut, ElevenLabs, and the Chroma Awards bring a capped room of AI filmmakers and creative technologists together for a concrete product demo, screening, and Q&A.",
-      events: [
-        card("CapCut x ElevenLabs - Chroma Awards - San Francisco Creator Meetup", "6:00 PM - 9:00 PM PT; programming starts 7:00 PM", "Private address, San Francisco", "Chroma Awards, CapCut, and ElevenLabs", "A one-hour program pairs a Chroma Awards overview with a CapCut generative-media demo, a screening, and Q&A for AI filmmakers, animators, musicians, game creators, and creative technologists.", "109 visible attendees, two first-party generative-media companies, and a defined demo-and-screening block provide credible room signal.", "Event full; join the waitlist. The exact venue is announced to accepted guests closer to the date, and the event is 21+ for alcohol service.", "https://luma.com/ajgzw3uj", "7.4/10", "Consider"),
-      ],
-    },
-    {
-      date: "Tuesday, December 1",
-      verdict: "Model training and interactive voice demos make this a strong AI night",
-      note: "Phonely leads with a concrete training-and-evals walkthrough at AWS. Deepgram offers the more interactive alternative: live voice agents, robots, accessibility tools, and an open demo mic.",
-      events: [
-        card("How to Train LLMs to Beat Frontier Models", "6:00 PM - 8:30 PM PT", "AWS Builder Loft, 525 Market St", "Phonely AI and AWS Builder Loft", "Phonely engineers show how they scrub real phone conversations, fine-tune a small model on AWS GPUs, and build evals that compare the base model, the fine-tuned model, and a stronger frontier model.", "191 visible attendees, named Phonely engineering and research speakers, an intermediate technical audience, and the first-party AWS venue create a strong practitioner room.", "Registration is open. Both the Luma RSVP and separate AWS Builder Center registration are required, along with a physical government-issued photo ID.", "https://luma.com/skwlv4im", "8.5/10", "Sign up now"),
-        card("Open Mic: Demo Night with Deepgram", "6:00 PM - 9:00 PM PT; demos start 6:30 PM", "Deepgram SF Collab Hub, 505 Howard St", "Deepgram Events and Bond AI", "Builders demo real-time AI avatars, voice games, phone-based authoring tools, accessibility products, robots, gadgets, and voice agents before an open mic where anyone can show a working Deepgram build.", "218 visible attendees, a first-party Deepgram venue and host, hands-on access to demos, and a concrete open-mic format create strong applied voice-AI signal.", "Registration is open. Builders can request a five-minute in-person or remote demo slot; food and drinks are provided.", "https://luma.com/rknv0ow1", "8.2/10", "Sign up now"),
-      ],
-    },
-    {
-      date: "Wednesday, December 2",
-      verdict: "MCP and production AI infrastructure lead a packed technical night",
-      note: "FastMCP brings first-party framework engineers together with LangChain and Microsoft at GitHub HQ. AI Infrastructure Night offers four concrete production talks, while SF Hardware Meetup brings deployed recycling robotics and industrial monitoring.",
-      events: [
-        card("FastMCP Meetup", "6:00 PM - 9:00 PM PT", "GitHub HQ, 88 Colin P Kelly Jr St", "Prefect / FastMCP", "FastMCP creator Jeremiah Lowin and engineers from FastMCP, LangChain, and Microsoft cover skills over MCP, async background tasks, authentication, Postgres, and multimodal MCP apps.", "222 visible attendees, first-party framework maintainers, adjacent platform experts, and GitHub's headquarters create a concentrated protocol-engineering room.", "Registration is open and free.", "https://luma.com/fastmcp-meetup-dec26", "8.8/10", "Sign up now"),
-        card("AI Infrastructure Night", "5:00 PM - 7:30 PM PT; talks start 6:00 PM", "Private address, Financial District", "Alien, Constal, Chalk AI, and Datastrato", "Four technical talks cover multi-provider sandbox routing and failover, running agents against large datasets from SQL, operating software in customer clouds, and governing agent access to enterprise data.", "480 visible attendees, named infrastructure builders, a dense hour of technical talks, and concrete production failure modes create a high-signal practitioner room.", "Registration is open with approval. The exact address is disclosed to accepted attendees.", "https://luma.com/z4b3wb9d", "8.6/10", "Sign up now"),
-        card("Hardware Fireside Chat @ Flux", "6:30 PM - 9:30 PM PT; talks start 7:00 PM", "Private address, San Francisco", "SF Hardware Meetup and Flux", "Three operator sessions cover Glacier's AI-powered recycling robots and vision systems at Recology, industrial equipment monitoring from EquipSight, and the infrastructure behind improving city water, waste, and energy systems.", "200 visible attendees, deployed physical-AI systems, named operators from Glacier, Recology, and EquipSight, and the 10,500-member SF Hardware Meetup create a high-signal room.", "Event full; join the waitlist. The exact address is disclosed to accepted guests, and RSVPs may be shared with recurring sponsors under the host's stated policy.", "https://luma.com/lx81wh0i", "8.4/10", "Sign up now"),
-      ],
-    },
-    {
-      date: "Thursday, December 3",
-      verdict: "Screened agent infrastructure leads three strong builder rooms",
-      note: "AI Tinkerers is the clear technical pick across runtimes, state, evals, permissions, and reliability. PostHog and Greptile add a newly listed agentic code-review demo room; Antler and ElevenLabs offer a broader voice build session.",
-      events: [
-        card("AI Tinkerers San Francisco: Agent Infrastructure Night", "6:00 PM - 9:00 PM PT", "Private address, San Francisco", "AI Tinkerers San Francisco and Omnara", "Six to eight short live demos and an open-hacking block cover sandboxes, runtimes, orchestration, memory, MCP integrations, evals, observability, auth, permissions, and production SLOs.", "A reviewed 40-person room, 61 current applications, no-sales-pitch rule, code-first demo format, and AI Tinkerers' 8,700-person SF technical community create exceptional room quality.", "Registration is open with organizer approval. The exact address is shared with accepted attendees; applicants should describe what they are building and one infrastructure problem they face.", "https://sf.aitinkerers.org/p/ai-tinkerers-san-francisco-agent-infrastructure-night", "8.9/10", "Sign up now"),
-        card("Agentic Code Review Demo Night", "5:00 PM - 8:00 PM PT", "Private address, Dogpatch", "PostHog and Greptile", "Builders demo agentic code-review, testing, and debugging loops, from catching bugs in agent-written pull requests to cheaper CI and production monitoring, followed by a host roundtable.", "A first-party PostHog and Greptile room, a full hour of live demos, and an explicit builder call create strong devtools signal despite hidden attendance.", "Registration is open with approval. The exact address is disclosed after registration; demo submissions are encouraged but not required to attend.", "https://luma.com/posthog-review-demos", "8.1/10", "Sign up now"),
-        card("Antler SF After Dark V2: Building with Voice", "5:30 PM - 10:00 PM PT; kickoff starts 6:30 PM", "Private address, China Basin", "Antler US and ElevenLabs", "Builders prototype voice agents with ElevenLabs engineers available for demos, debugging, office hours, feedback, and an extended hands-on build block.", "First-party ElevenLabs engineering support, a working-session format, and approval gating create credible builder signal despite the venture host and hidden attendance.", "Registration is open with approval. The exact address is disclosed to accepted attendees, and the room includes future founders as well as engineers and operators.", "https://luma.com/antlerus-fd0t", "7.7/10", "Consider"),
-      ],
-    },
-    {
-      date: "Friday, December 4",
-      verdict: "A technical AI Tinkerers room leads two after-work demo options",
-      note: "The GTM Engineering track is explicitly implementation-first and pitch-free. AWS Builder Loft offers a broader product-demo alternative with a structured 75-minute showcase block.",
-      events: [
-        card("GTM Engineering Demo Night: December Edition", "6:00 PM - 9:00 PM PT", "Private address, San Francisco", "AI Tinkerers San Francisco with Attio", "Builders demo AI systems that learn from outcomes across research, onboarding, growth, and revenue workflows, opening code, prompts, data models, traces, evals, approvals, and rollback paths.", "60 current applications, organizer screening for hands-on authorship, live five-minute slide-free demos, and an explicit no-vendor-pitches rule make this a technical room despite the GTM domain.", "Registration is open with organizer approval. The exact address is shared with accepted attendees, and applicants should describe what they have built or tested.", "https://sf.aitinkerers.org/p/gtm-engineering-demo-night-december-edition", "8.5/10", "Sign up now"),
-        card("AI Demo Night", "5:00 PM - 8:30 PM PT; demos start 5:45 PM", "AWS Builder Loft, 525 Market St", "Devnovate and AWS Builder Loft", "A 75-minute live showcase presents new AI products and builder projects, followed by community discussions and open demos.", "The first-party AWS venue, concrete demo agenda, approval gate, and new-listing exception provide credible room signal despite hidden attendance and a broader founder-and-investor audience.", "Registration is open with approval. Attendance is hidden on this new listing; the event begins at the earliest acceptable weekday time.", "https://luma.com/dwl3gurk", "7.1/10", "Consider"),
-      ],
-    },
-    {
-      date: "Saturday, December 5",
-      verdict: "Two substantive build days, but both demand an early full-day commitment",
-      note: "Claude Community offers the stronger room and ends with ten voted demos at 7:00 PM. ITCHATHON is a smaller applied alternative focused on concrete waste-management problems; neither offers an evening-only ticket.",
-      events: [
-        card("Claude Community x Release Before Ready Build Day", "9:00 AM - 9:00 PM PT; finalist demos start 7:00 PM", "Finix, 760 Market St", "Claude Community Events, Release Before Ready, and 500 Global", "Builders use Claude Code, Claude Desktop, and the Agent SDK to ship a working project in one day; the room votes and the ten most popular projects demo on the main stage at 7:00 PM.", "Claude Community has run 45 events across 11 cities, Release Before Ready cites more than 1,700 builders, and the first-party Claude tooling focus creates strong room signal despite hidden attendance.", "Registration is free with approval. This is a 12-hour build day beginning six hours before the preferred weekend window, with no separate evening-demo ticket.", "https://luma.com/clauderbr", "6.4/10", "Not recommended - best available"),
-        card("ITCHATHON: Solve Actual Problems in Waste", "10:00 AM - 6:00 PM PT; demos start 5:00 PM", "European Startup Embassy, 461 Bryant St", "ITCH, Bond AI, and Build Club", "Teams build solutions for waste-management problems sourced from SmartWaste founder Sara Eve Fuentes, then submit at 4:30 PM and demo at 5:00 PM.", "66 visible attendees, a concrete industry problem, Apify data tooling, and a demo-based one-day build format provide credible applied-AI signal.", "Registration is open. The full-day start is five hours before the preferred weekend window, and there is no separate demo-only ticket.", "https://luma.com/p2cjmz2s", "6.3/10", "Not recommended - best available"),
-      ],
-    },
-    {
-      date: "Sunday, December 6",
-      verdict: "A science-community reception is the marginal best available room",
-      note: "No SF AI or tech listing survived the hard filters after both primary Luma calendars and fallback sources were exhausted. Caltech's AGU reception is a credible science room at the right time, but it is social, narrowly targeted, and not an AI program.",
-      events: [
-        card("Caltech at AGU San Francisco", "5:00 PM - 7:00 PM PT", "SPiN San Francisco, 690 Folsom St", "Caltech Alumni Association", "Caltech alumni and the broader community gather ahead of AGU26 for a casual reception with welcome remarks from geochemist John Eiler, chair of Caltech's Division of Geological and Planetary Sciences.", "An official Caltech host, a named senior scientist, and the American Geophysical Union audience provide credible science and research signal.", "Free advance registration is required and closes December 1. This is a community reception, not an AI or technical program, and is listed only because no stronger in-scope SF option survived.", "https://www.alumni.caltech.edu/event/caltech-at-agu-san-francisco/", "6.1/10", "Not recommended - best available"),
-      ],
-    },
-    {
       date: "Monday, December 7",
-      verdict: "A pitch-free demo night leads a strong applied-AI alternative",
-      note: "WorkOS is the clear pick: a large builder room with live demos only and explicit bans on slides and company pitches. EliseAI and TypeSafe AI provide the focused alternative on evaluating a small multimodal model against larger systems.",
+      verdict: "Pitch-free demos lead a strong applied-AI alternative",
+      note: "WorkOS is the clear room-quality pick, although it is now full and waitlist-only. EliseAI and TypeSafe AI offer the more focused technical discussion on evaluating a small multimodal model against larger systems.",
       events: [
-        card("Demo Night @ WorkOS (December)", "5:30 PM - 8:00 PM PT", "WorkOS, 660 Market St", "WorkOS Events", "Builders show side projects, internal tools, open-source work, and startups through live demos, then get feedback from a room explicitly structured around shipping rather than pitching.", "362 visible attendees, a first-party WorkOS host and venue, and the live-demos-only, no-slides, no-company-pitches rules create an exceptional builder room.", "Registration is open. Demo submissions use a separate form linked from the event page; the lineup has not yet been announced.", "https://luma.com/demo-night-dec2026", "8.9/10", "Sign up now"),
-        card("Building with Jev: Applied AI at EliseAI & TypeSafe AI", "6:00 PM - 8:30 PM PT; panel starts 6:30 PM", "Private address, China Basin", "EliseAI and TypeSafe AI", "EliseAI's research team explains how it tested Jev's image mode on appliance serial plates, compared it with larger models, and tuned thresholds around accuracy, speed, and cost.", "Named product, research, and model-company speakers, a technical deep-dive and Q&A, and production maintenance data provide strong signal despite hidden attendance.", "Registration is open with approval. The event is at Andreessen Horowitz's SF office; the exact address is disclosed to accepted attendees.", "https://luma.com/ach582pi", "8.3/10", "Sign up now"),
+        card("Demo Night @ WorkOS (December)", "5:30 PM - 8:00 PM PT", "WorkOS, 660 Market St", "WorkOS Events", "Builders show side projects, internal tools, open-source work, and startups through live demos, then get feedback from a room structured around shipping rather than pitching.", "400 visible attendees, a first-party WorkOS host and venue, and live-demos-only rules with no slides or company pitches create an exceptional builder room.", "Event full; join the waitlist. Demo submissions use the separate form linked from the event page.", "https://luma.com/demo-night-dec2026", "8.9/10", "Sign up now"),
+        card("Building with Jev: Applied AI at EliseAI & TypeSafe AI", "6:00 PM - 8:30 PM PT; panel starts 6:30 PM", "Private address, China Basin", "EliseAI and TypeSafe AI", "EliseAI's research team explains how it tested Jev's image mode on appliance serial plates, compared it with larger models, and tuned thresholds around accuracy, speed, and cost.", "Named product, research, and model-company speakers, a technical deep dive, and production maintenance data provide strong signal despite hidden attendance.", "Registration requires approval. The event is at Andreessen Horowitz's SF office; the exact address is disclosed to accepted attendees.", "https://luma.com/ach582pi", "8.3/10", "Sign up now"),
       ],
     },
     {
       date: "Tuesday, December 8",
-      verdict: "Software factories, agent infrastructure, and durable demos make the strongest night in the window",
-      note: "Qodo, NVIDIA, GitHub, OpenAI, and MCP practitioners lead with a technical software-factory panel and live stations. Daytona adds a compact agent-infrastructure program, while Temporal and WorkOS keep their room pitch-free and demo-first.",
+      verdict: "Software factories and persistent agents make the strongest night in the window",
+      note: "Qodo's practitioner panel leads on engineering rigor. LangChain adds a founder-and-research room for persistent agents, while Daytona offers the most implementation-heavy mix of sandboxes, traces, evals, and agent infrastructure.",
       events: [
-        card("Agentic AI in the Wild: Software Factory Engineering", "5:00 PM - 8:00 PM PT; panel starts 5:40 PM", "Bright Data, 625 2nd St", "Qodo Dev Community, Bright Data, NVIDIA, and Bond AI", "Engineering leaders examine long-running coding agents, code verification, security, observability, self-hosted inference, and measurement, followed by live demo stations from NVIDIA, Qodo, GitHub, OpenAI, Bright Data, and the MCP community.", "Named GitHub Next and MCP Apps leaders, participating OpenAI and NVIDIA teams, a senior-engineer audience, and an explicit no-sales-pitches rule create the window's strongest software-factory room.", "Registration is open with approval and limited capacity. The event is 21+; some panelist names are still to be announced.", "https://luma.com/mobsaf60", "9.1/10", "Sign up now"),
-        card("Daytona AI Builders - SF, December 2026", "5:30 PM - 8:00 PM PT", "Private address, San Francisco", "Daytona with Brex", "Five focused talks cover forkable sandboxes for long-running agents, production-ready integrations and permissions, trace-to-eval workflows, episodic memory, and an additional Crusoe infrastructure session.", "317 visible attendees, first-party agent-runtime and observability speakers from Daytona, Nango, Langfuse, FalkorDB, and Crusoe, and a dense technical agenda create strong practitioner signal.", "Registration is open with approval. The exact address is disclosed to accepted attendees.", "https://luma.com/ai-builders-sf-dec", "8.8/10", "Sign up now"),
-        card("Durable AI Demo Night w/ Temporal and Corgi", "6:00 PM - 7:00 PM PT", "Private address, San Francisco", "Temporal Community and Bond AI", "Rapid live demos from Proofwise, Terse, WorkOS, Promptend, and additional builders show current AI and developer-tool stacks without slides or polished product pitches.", "86 visible attendees, a first-party Temporal host, Amanda Martin from WorkOS, and a no-slides, no-product-pitches format create a compact high-signal demo room.", "Registration is open with approval. The exact address is hidden on Luma, with building-entry instructions provided on the event page.", "https://luma.com/durable-ai-demo-night", "8.5/10", "Sign up now"),
+        card("Agentic AI in the Wild: Software Factory Engineering", "5:00 PM - 9:00 PM PT", "Bright Data, 625 2nd St", "Qodo, Bright Data, NVIDIA, and MCP Community", "GitHub Next, NVIDIA NeMoClaw, Qodo, and Bright Data engineers examine agent harnesses, code verification, trusted data, evals, and the controls needed to turn autonomous coding into dependable software production.", "Named engineers from GitHub Next and NVIDIA, a no-sales-pitches policy, and a four-hour first-party infrastructure program create the highest-signal practitioner room in the window.", "Registration is open with approval. The program begins at the earliest acceptable weekday time.", "https://luma.com/mobsaf60", "9.1/10", "Sign up now"),
+        card("LangChain Presents: Engineering Persistent Agents", "6:00 PM - 9:00 PM PT", "Exploratorium, Pier 15", "LangChain", "Harrison Chase and LangChain Labs discuss agents that operate across long time horizons, retain context, survive interruptions, and remain governable as they take on persistent work.", "A first-party LangChain program, the framework's founding team, a substantive persistent-agent theme, and the Exploratorium venue create a strong technical room.", "Registration is open with approval. Capacity and visible attendance are not published.", "https://luma.com/213ppkvj", "8.9/10", "Sign up now"),
+        card("Daytona AI Builders SF - December 2026", "5:30 PM - 8:00 PM PT", "Private address, San Francisco", "Daytona", "Talks cover sandbox boundaries for agents, Brex's trace-to-eval loop, Langfuse observability, and the infrastructure required to run and debug autonomous coding systems.", "522 visible attendees, concrete production talks, and a first-party agent-sandbox host create a large but technically credible builder room.", "Registration is open with approval. The exact venue is disclosed to accepted attendees.", "https://luma.com/ai-builders-sf-dec", "8.8/10", "Sign up now"),
       ],
     },
     {
       date: "Wednesday, December 9",
-      verdict: "A closed robot-learning room leads a hands-on creative-AI jam",
-      note: "HackerSquad and Bright Data offer the more technical physical-AI program on simulation, real-world data, and deployment feedback loops, but registration is closed. The Codex video-generation jam is the open, hands-on alternative.",
+      verdict: "Agent interfaces lead two hands-on and physical-AI alternatives",
+      note: "TinyFish, Vercel, Merge, Salesforce, and DeepEval offer the strongest program on designing products for agent users. The robot-learning room is closed, while the Codex video jam is sold out; both remain visible because their technical signal is still useful.",
       events: [
-        card("Robot Learning #03: Simulation vs Reality & the Robot Data Engine", "5:00 PM - 8:30 PM PT; demos start 5:45 PM", "Bright Data Web Data Loft, 625 2nd St", "Bright Data and HackerSquad", "Short demos and a practitioner panel examine simulated, real-world, and demonstration data for VLAs and world models, transfer gaps, task-relevant evals, and feedback loops from deployment failures into training.", "A private Bright Data and HackerSquad room, a sharply technical physical-AI scope, and a researcher-and-ML-engineer audience provide credible signal despite hidden attendance and unnamed presenters.", "Registration is closed. The host page says the event is not currently accepting registrations; contact the host or subscribe for updates.", "https://luma.com/robot-learning-data-engine-dec9-2026", "7.6/10", "Consider"),
-        card("Codex Community Hack Night - Video Generation Jam", "6:00 PM - 9:30 PM PT; build sprint starts 6:30 PM", "Private address, Yerba Buena", "HackerSquad, Pollo Community, and Amplitude Community", "Participants use Codex to turn an idea into a creative brief, script, and shot plan, then build a 15- to 30-second brand video with Pollo AI before an end-of-night screening and audience vote.", "A reputable builder community, a 90-minute hands-on sprint, supplied generation credits, and a concrete premiere format provide credible signal despite hidden attendance and a mixed technical-and-creative audience.", "Registration is open with approval. The venue is still to be confirmed, attendance is hidden, and no coding or filmmaking experience is required.", "https://luma.com/video-generation-jam-with-codex-1", "7.8/10", "Consider"),
+        card("How to build products agents want?", "6:30 PM - 9:00 PM PT", "Entrepreneurs First, 501 Folsom St", "TinyFish Events, LSquare, and DeepEval", "Engineers and product leaders from Vercel, Merge, TinyFish, and Salesforce cover MCP design, agent-facing interfaces, production agent evals, and the engineering choices behind tools that agents can use reliably.", "Four named practitioner talks, concrete MCP and eval topics, and partners with real agent infrastructure create a high-signal room despite hidden attendance.", "Registration is open with approval. Pizza and doors are at 6:30 PM; talks begin at 7:00 PM.", "https://luma.com/zfo2h3w6", "8.7/10", "Sign up now"),
+        card("Codex Community Hack Night - Video Generation Jam", "6:00 PM - 9:30 PM PT; build sprint starts 6:30 PM", "Private address, Yerba Buena", "HackerSquad, Pollo Community, and Amplitude Community", "Participants use Codex to turn an idea into a creative brief, script, and shot plan, then build a short brand video before an end-of-night screening and audience vote.", "129 visible attendees, a reputable builder community, a 90-minute hands-on sprint, and a concrete premiere format provide credible applied-AI signal.", "Sold out. The venue is disclosed to confirmed attendees, and the event is accessible to mixed technical and creative backgrounds.", "https://luma.com/video-generation-jam-with-codex-1", "7.8/10", "Consider"),
+        card("Robot Learning #03: Simulation vs Reality & Robot Data Engine", "5:00 PM - 8:30 PM PT", "Bright Data, 625 2nd St", "Bright Data and HackerSquad", "Short demos and a practitioner panel examine simulated, real-world, and demonstration data for VLAs and world models, transfer gaps, task-relevant evals, and feedback loops from deployment failures into training.", "A private Bright Data and HackerSquad room, a sharply technical physical-AI scope, and a researcher-and-ML-engineer audience provide credible signal despite hidden attendance.", "Registration is closed. The host page says the event is not currently accepting registrations; contact the host or subscribe for updates.", "https://luma.com/robot-learning-data-engine-dec9-2026", "7.6/10", "Consider"),
+      ],
+    },
+    {
+      date: "Thursday, December 10",
+      verdict: "Inference systems and databases anchor a technical infrastructure night",
+      note: "vLLM and AMD offer the deepest systems program. PlanetScale adds a mature database community with deployed infrastructure stories, while CoralBricks is a smaller focused option on fast open models in CI.",
+      events: [
+        card("vLLM x AMD Meetup: Agentic Inference", "6:00 PM - 9:00 PM PT", "Private address, San Francisco", "vLLM and AMD", "Engineers cover unified memory and bandwidth for agentic inference, monokernel execution, and running MiniMax M3.1 Flash on AMD MI355X infrastructure.", "A first-party vLLM and AMD room with concrete model-serving and GPU-systems talks creates unusually strong inference-engineering signal.", "Registration is open with approval. The exact address is disclosed to accepted attendees.", "https://luma.com/vllm-r0zt", "8.7/10", "Sign up now"),
+        card("THE SF DATABASE MEETUP: December", "5:30 PM - 9:00 PM PT", "PlanetScale, 108 Natoma St", "PlanetScale", "Database builders from git.cafe, Supermemory, and the PlanetScale ecosystem present infrastructure work and production lessons in a room centered on modern data systems.", "A first-party PlanetScale venue, named database and memory-system builders, and a recurring practitioner community provide strong room quality.", "Registration is open with approval. The agenda still includes one speaker slot marked to be announced.", "https://luma.com/planet-dhx0", "8.2/10", "Sign up now"),
+        card("Tech talk - Fast Inference in CI", "5:30 PM - 7:30 PM PT", "Pacific Foundations, 142 Minna St", "CoralBricks", "A focused technical talk examines running fast open models in CI/CD workflows, balancing inference speed, cost, and quality before an open practitioner discussion.", "72 visible attendees, a concrete developer-infrastructure topic, and approval gating create a credible focused room, though the speaker detail is thinner than the night's leaders.", "Registration is open with approval. The host also plans to add remote viewing links, but this card is for the in-person San Francisco room.", "https://luma.com/5daw1diy", "7.3/10", "Consider"),
+      ],
+    },
+    {
+      date: "Friday, December 11",
+      verdict: "Durable agent demos make the clear after-work room",
+      note: "HackerSquad's evening program turns a daytime build event into concrete finalist demos and a practitioner panel on production reliability, recovery, idempotency, and human approval.",
+      events: [
+        card("AI Reliability & AI Teams in the Enterprise", "5:00 PM - 8:00 PM PT; demos start 5:30 PM", "AWS Builder Loft, 525 Market St", "HackerSquad", "Finalists from Durable Agents Hack Day demo systems that recover from failures, wait for human approval, and resume interrupted work, followed by a panel on moving agents into production.", "A first-party AWS venue, live finalist demos, and a sharply scoped panel on retries, duplicate actions, durable workflows, and human control create strong enterprise-agent signal.", "Registration is open. The evening program is available without participating in the daytime hackathon.", "https://luma.com/durable-agents-panel", "8.2/10", "Sign up now"),
+      ],
+    },
+    {
+      date: "Saturday, December 12",
+      verdict: "Two substantive agent build days, but both require an early commitment",
+      note: "The rooms have real first-party engineering support and large builder cohorts, but their morning starts are five or more hours before the preferred weekend window. They remain visible only as the day's marginal best-available options.",
+      events: [
+        card("Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon", "9:30 AM - 5:30 PM PT; happy hour follows", "Private address, San Francisco", "Durable Intelligence, Anthropic, and Microsoft", "Roughly 200 engineers build multi-agent systems with support from Anthropic's applied AI team and Microsoft AI, then present finalist demos.", "First-party Anthropic and Microsoft engineering support, a substantive swarm-engineering brief, and a demo finish create strong technical signal.", "Registration is open with approval. The 9:30 AM start is five and a half hours before the preferred weekend window, so this is not an evening recommendation.", "https://luma.com/FrontierSwarms", "6.4/10", "Not recommended - best available"),
+        card("1Password x Grok Bot Santa's Agenthon", "10:00 AM - 7:00 PM PT", "Private address, San Francisco", "1Password Developers and Grok Bot", "A projected 200 engineers build AI agents over a holiday-themed challenge with 1Password developer tooling, mentor support, demos, and $10,000 in prizes.", "A first-party 1Password developer host, a concrete build format, and a large engineering cohort provide credible signal beneath the seasonal wrapper.", "Registration is open with approval. The 10:00 AM start is five hours before the preferred weekend window, so this is listed only as a marginal best-available option.", "https://luma.com/1password-hra2", "6.3/10", "Not recommended - best available"),
+      ],
+    },
+    {
+      date: "Sunday, December 13",
+      verdict: "A strong software-agent build day starts too early for the weekend profile",
+      note: "Vercel and Factory provide excellent tooling and a real ten-hour engineering brief, but the 10:00 AM start is far outside the preferred weekend window. It stays visible as the day's marginal best available option.",
+      events: [
+        card("Sleigh the Backlog: Vercel x Factory Hackathon", "10:00 AM - 8:00 PM PT", "475 Brannan St", "Vercel and Factory", "Builders use Factory's Droid SDK and Vercel Sandbox to attack real software backlogs, instrument autonomous coding loops, and ship a working result over a ten-hour build day.", "First-party Vercel and Factory support, production-grade agent tooling, and a full build-to-demo format create strong technical signal.", "Registration is open with approval. The 10:00 AM start is five hours before the preferred weekend window, so this is not an evening recommendation.", "https://luma.com/sleigh", "6.4/10", "Not recommended - best available"),
+      ],
+    },
+    {
+      date: "Monday, December 14",
+      verdict: "Energy infrastructure leads a practical open-source workshop",
+      note: "9Zero has the stronger prepared program on serving large electrical loads. Noisebridge offers the more informal, hands-on alternative for software infrastructure questions and demos.",
+      events: [
+        card("E-Discuss SF: Clean Capacity for Large Loads", "6:00 PM - 8:00 PM PT; talk starts 6:30 PM", "9Zero, 350 California St, 4th Floor", "9Zero", "Erin Boyle leads a technical discussion on clean electrical capacity for large loads, an increasingly important infrastructure constraint for data centers and AI compute.", "A named expert, a climate-and-energy technology venue, and a concrete infrastructure problem provide credible technical signal despite hidden attendance.", "Registration is open. The listing does not publish a visible attendee count.", "https://luma.com/du1v3e0d", "6.8/10", "Consider"),
+        card("All things software infrastructure", "7:00 PM - 8:30 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace", "A recurring open workshop covers software infrastructure through short lessons, demos, questions, readings, and collaborative troubleshooting; attendees are encouraged to bring a laptop.", "Noisebridge's long-running technical community and hands-on format provide credible grassroots signal, though the agenda and attendance are intentionally loose.", "Free recurring workshop. Attendance is hidden, and topic depth depends on the people who show up that week.", "https://www.meetup.com/noisebridge/events/xvzbjtyjcqbsb/", "6.2/10", "Not recommended - best available"),
+      ],
+    },
+    {
+      date: "Tuesday, December 15",
+      verdict: "Reinforcement learning and software factories lead a deep technical night",
+      note: "Inferact and AI Valley offer the most concentrated research room, though access is tightly curated. Steve Yegge's builder discussion and Sazabi's internal-software-factory meetup are strong, more accessible alternatives.",
+      events: [
+        card("Inferact (vLLM) RL Christmas Party", "6:30 PM - 9:30 PM PT", "Private rooftop, Union Square", "Inferact, vLLM, and AI Valley", "A curated supper brings reinforcement-learning researchers and engineers together for technical conversation on RL systems, model training, and the infrastructure behind vLLM's ecosystem.", "vLLM creator Woosuk Kwon, a tightly scoped RL audience, and an invite-only research format create exceptional room quality despite the holiday framing.", "Invite-only and capacity-limited; request access through the event page. The exact address is disclosed to accepted guests.", "https://luma.com/aivalley-hncs", "8.7/10", "Sign up now"),
+        card("What Stays Human: Decisions Builder Teams Must Make Now", "5:45 PM - 8:30 PM PT", "Private address, SoMa", "SageOx Community", "Steve Yegge and Ajit Banerjee examine which decisions AI-native builder teams should automate, which require human judgment, and how engineering organizations should adapt now.", "Two named veteran engineering leaders, a 70-person cap, and a decision-oriented format create a concentrated senior-builder room.", "Registration is open with approval. The exact address is disclosed to accepted attendees.", "https://luma.com/q84vyxqw", "8.3/10", "Sign up now"),
+        card("SF Software Factory Meetup: December 2026", "5:30 PM - 9:00 PM PT", "Hanwha AI Center, private SF address", "Sazabi", "Engineers from Tembo, Sazabi, Falconer, and Dosu discuss internal software factories, agent-driven development loops, and the systems required to scale AI-assisted engineering.", "58 visible attendees, four named infrastructure teams, and a deliberately technical software-factory theme create strong practitioner signal.", "Registration is open with approval. The exact address is disclosed to accepted attendees.", "https://luma.com/iqahb2ev", "8.1/10", "Sign up now"),
+      ],
+    },
+    {
+      date: "Wednesday, December 16",
+      verdict: "DSPy practitioners lead a high-signal technical program",
+      note: "The DSPy meetup is the clear pick for evals and programmatic language-model systems. Fireworks and LangChain offer a scarce-ticket social alternative whose room quality is stronger than its movie-centered program.",
+      events: [
+        card("Bay Area DSPy Meetup & Book Launch", "5:00 PM - 8:30 PM PT", "Figma, 760 Market St, 10th Floor", "Drew Breunig and the Bay Area DSPy community", "Practitioners from Every, Berkeley, TypeSafe, and Snowflake cover DSPy optimizers, evals, structured language-model programs, and lessons from production systems.", "158 visible attendees, named expert speakers, a first-party Figma venue, and a dense technical agenda create an excellent practitioner room.", "Registration is open with approval. The program begins at the earliest acceptable weekday time.", "https://luma.com/2czukysp", "8.7/10", "Sign up now"),
+        card("Dune: Part Three Pre-Release Screening", "6:00 PM check-in; film starts 6:45 PM PT", "Private screening venue, San Francisco", "Fireworks AI and LangChain", "A small pre-release screening brings the Fireworks AI and LangChain communities together for informal conversation before the film.", "First-party hosts from two leading AI infrastructure communities and scarce capacity provide room signal, but there is no technical program.", "Three spots remained when checked; registration requires approval. This is a social movie night, so treat it as the lower-priority alternative.", "https://luma.com/fireworks-imk2", "7.1/10", "Consider"),
+      ],
+    },
+    {
+      date: "Thursday, December 17",
+      verdict: "A paired AI build session leads a company-community social option",
+      note: "Imbue Studio's maker night is the substantive pick: paired hands-on work, open agent tooling, and demos. Together AI's screening is useful mainly for the room, not the program.",
+      events: [
+        card("Maker Mash-up Night with Imbue Studio", "6:00 PM - 10:00 PM PT", "Private address, Civic Center", "Imbue Events", "Attendees pair up to build small projects with Imbue's open agent ecosystem, work through a structured maker session, and close with demos.", "A first-party AI research-and-tools host, hands-on pairing, and a ship-and-demo format provide strong applied builder signal despite hidden attendance.", "Registration is open. The exact address is disclosed to confirmed attendees.", "https://luma.com/yb3589nm", "8.0/10", "Sign up now"),
+        card("Together at the Movies: Avengers Doomsday", "5:30 PM check-in; film starts 6:00 PM PT", "Alamo Drafthouse, 2550 Mission St", "Together AI", "Together AI gathers its local engineer and researcher community for an informal screening and conversation before the film.", "A first-party frontier-model infrastructure host and a concentrated technical community provide credible room signal, but the evening has no formal technical content.", "Registration is open with approval. Treat this as a social room-quality bet, not a technical program.", "https://luma.com/together-7qta", "6.7/10", "Consider"),
+      ],
+    },
+    {
+      date: "Friday, December 18",
+      verdict: "Robotics demos lift a holiday social above the day's thin field",
+      note: "Mission Robotics is still a holiday party, but live work from Degrees of Freedom members and hackathon teams gives it enough physical-AI substance to clear the Consider floor.",
+      events: [
+        card("Ugly Sweater Robot Holiday Party", "6:00 PM PT", "Mission Robotics, private Mission District address", "Mission Robotics", "Robotics builders, Degrees of Freedom members, and hackathon teams gather around live robot demos and year-end project showcases.", "A dedicated robotics venue, a recurring embodied-AI community, and actual hardware demos create credible room signal beneath the social format.", "Registration is open with approval. The exact address is disclosed to accepted attendees, and the listing does not publish an end time or visible count.", "https://luma.com/mission-ugly-sweater", "6.7/10", "Consider"),
+      ],
+    },
+    {
+      date: "Saturday, December 19",
+      verdict: "A substantive robot-foundation-model reading club starts an hour too early",
+      note: "The content is unusually strong for a weekend research circle, but the 2:00 PM start is outside the preferred weekend window. It stays visible only as the day's marginal best available option.",
+      events: [
+        card("Robotics & World Models Reading Club 42: Spatial Intelligence for Robot Foundation Models", "2:00 PM - 5:00 PM PT; keynote starts 2:30 PM", "Private address, San Francisco", "Saturday Robotics and Junfan Zhu", "Haoquan Fang of Stanford SVL and NVIDIA presents spatial intelligence for robot foundation models through MolmoAct, MolmoAct2, and SAM2Act, followed by Q&A and a paper roundtable.", "A named Stanford and NVIDIA researcher, concrete model families, and a recurring research-first format provide strong physical-AI substance.", "Registration is open. The 2:00 PM start is an hour earlier than the preferred weekend window, so this is listed only as the day's best available option.", "https://luma.com/mt349nb5", "6.4/10", "Not recommended - best available"),
+      ],
+    },
+    {
+      date: "Sunday, December 20",
+      verdict: "Open night",
+      note: "",
+      events: [],
+    },
+    {
+      date: "Monday, December 21",
+      verdict: "A grassroots electronics workshop is the day's marginal best option",
+      note: "Noisebridge offers real hands-on access to soldering, test equipment, embedded systems, programming, and robotics, but the recurring open-lab format has no fixed advanced agenda or visible attendance.",
+      events: [
+        card("Circuit Hacking Monday - Open Electronics Workshop", "7:00 PM - 9:00 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace", "Participants work directly with soldering tools, oscilloscopes, microcontrollers, embedded systems, programming, robotics, and electronics repair with help from the Noisebridge community.", "Noisebridge's long-running hacker community and a genuinely hands-on hardware format provide credible grassroots technical signal.", "Free recurring workshop. Attendance is hidden and the depth varies with participant projects, so this is the day's marginal best available option.", "https://www.meetup.com/noisebridge/events/cqwfbvyjcqbcc/", "6.2/10", "Not recommended - best available"),
       ],
     },
   ],
