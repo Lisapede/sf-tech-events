@@ -12,7 +12,7 @@ const card = (
 ) => ({ title, time, venue, host, why, signal, notes, link, score, recommendation });
 
 window.plannerData = {
-  checkedAt: "December 13, 2026 at 3:05 AM PT",
+  checkedAt: "December 13, 2026 at 5:06 AM PT",
   updatedAt: "December 13, 2026",
   windowLabel: "December 13, 2026 → December 27, 2026",
   featured: [
@@ -31,20 +31,21 @@ window.plannerData = {
       link: "https://luma.com/2czukysp",
     },
     {
-      title: "Maker Mash-up Night with Imbue Studio",
+      title: "Ramp AI Eng Meetup #1: Harnesses",
       date: "Thu, Dec 17",
-      recommendation: "Consider",
-      summary: "Imbue pairs builders for a guided agent-tooling session that ends with working demos and peer review.",
-      link: "https://luma.com/yb3589nm",
+      recommendation: "Sign up now",
+      summary: "Ramp engineers and former Segment and Codex CTO Calvin French-Owen unpack agent loops, state, context, tools, and sandboxes.",
+      link: "https://luma.com/ramp-harnesses",
     },
   ],
   days: [
     {
       date: "Sunday, December 13",
-      verdict: "A strong software-agent build day starts too early for the weekend profile",
-      note: "Vercel, Factory, and Orion provide excellent tooling and a real ten-hour engineering brief, but the 10:00 AM start is far outside the preferred weekend window. It stays visible as the day's marginal best available option.",
+      verdict: "Two substantive agent and world-model build days start far too early",
+      note: "Vercel and Factory offer the tighter software-agent brief; IFM and Reactor add frontier world-model access and a larger live room. Both start hours before the preferred weekend window, so neither clears the recommendation tier.",
       events: [
         card("Sleigh the Backlog: Vercel x Factory x Orion Hackathon", "10:00 AM - 8:00 PM PT", "475 Brannan St", "Vercel, Factory, and Orion", "Builders use Factory's Droid SDK and Vercel Sandbox to attack real software backlogs, instrument autonomous coding loops, and ship a working result over a ten-hour build day.", "First-party Vercel and Factory support, production-grade agent tooling, and a full build-to-demo format create strong technical signal.", "Registration is open with approval. The 10:00 AM start is five hours before the preferred weekend window, so this is not an evening recommendation.", "https://luma.com/sleigh", "6.4/10", "Not recommended - best available"),
+        card("IFM PAN 2 World Model Build Day", "9:00 AM - 7:00 PM PT", "Private downtown address, San Francisco", "IFM, Reactor, and B.E.L.L.E Community", "Builders use IFM's FastPAN2 world model to ship tools and applications for robotics, agent learning, science, games, and planning, then present working projects for judging.", "264 visible attendees, first-party model access, Reactor's real-time AI infrastructure, technical mentoring, concrete judging criteria, and a full build-to-demo format create strong substance despite the broad community host.", "Registration is open with approval. The 9:00 AM start is six hours before the preferred weekend window, so this remains a best-available daytime option rather than an evening recommendation.", "https://luma.com/3gtnhmf6", "6.3/10", "Not recommended - best available"),
       ],
     },
     {
@@ -58,32 +59,32 @@ window.plannerData = {
     },
     {
       date: "Tuesday, December 15",
-      verdict: "Reinforcement learning and software factories lead a deep technical night",
-      note: "Inferact and AI Valley offer the most concentrated research room, though access is tightly curated. Steve Yegge's builder discussion and Sazabi's internal-software-factory meetup are strong, more accessible alternatives.",
+      verdict: "Reinforcement learning, embodied AI, and software factories make a deep technical night",
+      note: "Inferact and AI Valley offer the most concentrated research room. OpenAI's sim-to-real fireside adds a tightly scoped embodied-AI discussion, while Sazabi is the strongest accessible practitioner room for internal software factories.",
       events: [
-        card("Inferact (vLLM) RL Christmas Party", "7:00 PM - 9:30 PM PT", "Private rooftop, Union Square", "Inferact, vLLM, and AI Valley", "A curated supper brings reinforcement-learning researchers and engineers together for technical conversation on RL systems, model training, and the infrastructure behind vLLM's ecosystem.", "vLLM creator Woosuk Kwon, a tightly scoped RL audience, and an invite-only research format create exceptional room quality despite the holiday framing.", "Invite-only and capacity-limited; request access through the event page. The exact address is disclosed to accepted guests.", "https://luma.com/aivalley-hncs", "8.7/10", "Sign up now"),
-        card("What Stays Human: Decisions Builder Teams Must Make Now", "5:45 PM - 8:30 PM PT", "Private address, SoMa", "SageOx Community", "Steve Yegge and Ajit Banerjee examine which decisions AI-native builder teams should automate, which require human judgment, and how engineering organizations should adapt now.", "96 visible attendees and two named veteran engineering leaders create a concentrated senior-builder room around decisions AI-native teams must make now.", "Sold out and no longer taking registrations. The venue is not wheelchair accessible.", "https://luma.com/q84vyxqw", "8.3/10", "Sign up now"),
+        card("Inferact (vLLM) RL Christmas Party", "6:30 PM - 9:30 PM PT", "Private rooftop, Union Square", "Inferact, vLLM, and AI Valley", "A curated supper brings reinforcement-learning researchers and engineers together for technical conversation on RL systems, model training, and the infrastructure behind vLLM's ecosystem.", "vLLM creator Woosuk Kwon, a tightly scoped RL audience, and an invite-only research format create exceptional room quality despite the holiday framing.", "Invite-only and capacity-limited; request access through the event page. The exact address is disclosed to accepted guests.", "https://luma.com/aivalley-hncs", "8.7/10", "Sign up now"),
+        card("Researcher Evening with OpenAI", "5:00 PM - 8:00 PM PT; fireside starts 5:30 PM", "Private address, Clarendon Heights", "Shaya Deaton, Ascension by AGI House SF, and Kaius", "OpenAI MTS Mikhail Balakhno examines sim-to-real data, benchmarking robot models against physical outcomes, and the remaining gaps between simulation and deployment, followed by audience Q&A.", "A named OpenAI technical speaker, an explicitly researcher-focused audience, a narrow embodied-AI brief, and an approval-screened small-room format create excellent technical signal despite hidden attendance.", "Registration is open with approval. The exact address is disclosed to accepted attendees.", "https://luma.com/z4j09m3b", "8.4/10", "Sign up now"),
         card("SF Software Factory Meetup: December 2026", "5:30 PM - 9:00 PM PT", "Hanwha AI Center, private SF address", "Sazabi", "Engineers from Tembo, Sazabi, Vectoral, and Dosu discuss internal software factories, agent-driven development loops, and the systems required to scale AI-assisted engineering.", "188 visible attendees, four named infrastructure teams, and a deliberately technical software-factory theme create strong practitioner signal.", "Registration is open with approval. The exact address is disclosed to accepted attendees.", "https://luma.com/iqahb2ev", "8.1/10", "Sign up now"),
       ],
     },
     {
       date: "Wednesday, December 16",
-      verdict: "DSPy and production recommendation systems make a deep ML night",
-      note: "DSPy is the clear pick for evals and programmatic language-model systems. The waitlisted Faire, Paramount, and Anyscale session offers practical RecSys infrastructure depth, while Fireworks and LangChain remain a social room-quality bet.",
+      verdict: "DSPy, production recommendation systems, and legal-agent workflows make a deep applied-ML night",
+      note: "DSPy is the clear pick for evals and programmatic language-model systems. The waitlisted Anyscale room offers production RecSys infrastructure depth, while Legal AI Vibe Lab adds live demos and workflow teardowns in a capped operator room.",
       events: [
         card("Bay Area DSPy Meetup & Book Launch", "5:30 PM - 8:30 PM PT", "Figma, 760 Market St, 10th Floor", "Drew Breunig and the Bay Area DSPy community", "Practitioners from Every, Berkeley, TypeSafe, and Snowflake cover DSPy optimizers, evals, structured language-model programs, and lessons from production systems.", "161 visible attendees, named expert speakers, a first-party Figma venue, and a dense technical agenda create an excellent practitioner room.", "Registration is open with approval. Doors open at 5:30 PM and the lightning talks begin at 6:00 PM.", "https://luma.com/2czukysp", "8.7/10", "Sign up now"),
         card("RecSys in Production: Faire x Paramount x Anyscale", "5:30 PM - 8:30 PM PT; talks start 6:00 PM", "Private address, San Francisco", "Anyscale, Faire, and Paramount", "ML infrastructure leaders explain how production recommendation systems combine classical rankers, two-tower deep learning, embeddings, LLM workloads, and emerging personal agents.", "93 visible attendees, named senior ML practitioners from Faire and Paramount, and Anyscale's Ray ecosystem create a strong production-ML room.", "Event full; join the waitlist. The exact address is disclosed to accepted attendees.", "https://luma.com/anyscale-x9al", "8.2/10", "Sign up now"),
-        card("Dune: Part Three Pre-Release Screening", "6:00 PM check-in; film starts 6:45 PM PT", "Alamo Drafthouse, 2550 Mission St", "Fireworks AI and LangChain", "A small pre-release screening brings the Fireworks AI and LangChain communities together for informal conversation before the film.", "First-party hosts from two leading AI infrastructure communities and scarce capacity provide room signal, but there is no technical program.", "Sold out and no longer taking registrations. This is a social movie night, so treat it as the lower-priority alternative.", "https://luma.com/fireworks-imk2", "7.1/10", "Consider"),
+        card("Legal AI Vibe Lab #7: Agents, Workflows, and the Future of Legal Work", "6:00 PM - 10:00 PM PT; demos start 7:00 PM", "Private address, West Portal", "Legal AI Vibe Lab at Vibe House", "Legal operators and AI builders run live demos, feedback sessions, and workflow teardowns across research, contract and invoice review, discovery, legal operations, risk, and human supervision.", "32 visible attendees, a deliberately capped approval-only format, recurring operator community, and no-vendor-theater rule create a credible applied-agent room with concrete work to compare.", "Event full; join the waitlist. The exact address is disclosed to accepted attendees.", "https://luma.com/legal-ai", "7.7/10", "Consider"),
       ],
     },
     {
       date: "Thursday, December 17",
-      verdict: "A sold-out agent-swarms dinner leads hands-on building and a company-community social",
-      note: "Afore's tiny sold-out dinner has the highest room quality for multi-agent orchestration and reliability. Imbue Studio is the substantive accessible pick with paired hands-on work and demos; Together AI's screening is useful mainly for the room.",
+      verdict: "Agent-harness engineering leads a sold-out swarm dinner and hands-on building",
+      note: "Ramp has the strongest prepared program on execution loops, durable state, context, tools, and isolated sandboxes. Afore remains visible for its exceptional but sold-out swarm room, while Imbue offers the accessible hands-on alternative.",
       events: [
+        card("Ramp AI Eng Meetup #1: Harnesses", "6:30 PM - 9:00 PM PT; talks start 7:00 PM", "Private Financial District address", "Ramp Events", "Ramp launches its SF AI engineering series with short technical talks and lightning demos on agent execution loops, durable state, context management, tool dispatch, and isolated cloud environments.", "Former Segment CTO and former Codex engineer Calvin French-Owen joins Ramp's agent-harness engineer Alexander Osmonov in a deliberately small, approval-screened practitioner room.", "Registration is open with approval. The exact address is disclosed to confirmed guests.", "https://luma.com/ramp-harnesses", "8.5/10", "Sign up now"),
         card("Agent Swarm Dinner @ Afore", "6:00 PM - 8:00 PM PT", "Afore, 680 2nd St", "Afore Events", "A tightly curated dinner examines orchestration, emergent behavior, cost efficiency, and reliability as agent systems move from single workflows to coordinated swarms.", "18 visible attendees against a stated 15-person format, a sharply scoped frontier-agent topic, and an approval-screened researcher and builder audience create exceptional small-room signal.", "Sold out and no longer taking registrations. Keep it visible for room-quality signal and monitor the page only for a reopening.", "https://luma.com/qd1jc0an", "8.3/10", "Sign up now"),
         card("Maker Mash-up Night with Imbue Studio", "6:00 PM - 10:00 PM PT", "Imbue, 292 Ivy St", "Imbue Events", "Attendees pair up to build small projects with Imbue's open agent ecosystem, work through a structured maker session, and close with demos.", "32 visible attendees, a first-party AI research-and-tools host, hands-on pairing, guided onboarding, and a ship-and-demo format provide unusually strong applied signal.", "Registration is open, with the live room now above the normal attendance floor.", "https://luma.com/yb3589nm", "7.7/10", "Consider"),
-        card("Together at the Movies: Avengers Doomsday", "5:15 PM check-in; film starts 6:00 PM PT", "Alamo Drafthouse, 2550 Mission St", "Together AI", "Together AI gathers its local engineer and researcher community for an informal screening and conversation before the film.", "A first-party frontier-model infrastructure host and a concentrated technical community provide credible room signal, but the evening has no formal technical content.", "Registration is open with approval. Treat this as a social room-quality bet, not a technical program.", "https://luma.com/together-7qta", "6.7/10", "Consider"),
       ],
     },
     {
