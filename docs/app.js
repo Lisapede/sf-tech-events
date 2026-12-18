@@ -131,8 +131,15 @@ function renderTasteProfile() {
 function parseDayDate(dateStr) {
   const dateSource = scan.checkedAt || scan.updatedAt;
   const yearMatch = dateSource && dateSource.match(/\d{4}/);
-  const year = yearMatch ? yearMatch[0] : new Date().getFullYear();
+  let year = yearMatch ? Number(yearMatch[0]) : new Date().getFullYear();
   const cleaned = dateStr.replace(/^[^,]+,\s*/, "");
+  const firstDay = scan.days && scan.days[0] && scan.days[0].date;
+  if (firstDay) {
+    const firstCleaned = firstDay.replace(/^[^,]+,\s*/, "");
+    const firstMonth = new Date(`${firstCleaned}, ${year}`).getMonth();
+    const targetMonth = new Date(`${cleaned}, ${year}`).getMonth();
+    if (targetMonth < firstMonth) year += 1;
+  }
   const parsed = new Date(`${cleaned}, ${year}`);
   return isNaN(parsed) ? null : parsed;
 }
