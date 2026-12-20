@@ -12,66 +12,49 @@ const card = (
 ) => ({ title, time, venue, host, why, signal, notes, link, score, recommendation });
 
 window.plannerData = {
-  checkedAt: "December 18, 2026 at 2:06 PM PT",
-  updatedAt: "December 18, 2026",
-  windowLabel: "December 18, 2026 → January 1, 2027",
+  checkedAt: "December 20, 2026 at 11:12 AM PT",
+  updatedAt: "December 20, 2026",
+  windowLabel: "December 20, 2026 → January 3, 2027",
   featured: [
-    {
-      title: "Ugly Sweater Robot Holiday Party @ Mission Robotics",
-      date: "Fri, Dec 18",
-      recommendation: "Sign up now",
-      summary: "Mission Robotics and CoreWeave put live local robot demos inside a rare 383-person embodied-AI holiday room.",
-      link: "https://luma.com/mission-ugly-sweater",
-    },
-    {
-      title: "c0mpiled: Video Game Showcase!",
-      date: "Fri, Dec 18",
-      recommendation: "Sign up now",
-      summary: "A builder-first software, AI, and design community turns its year-end gathering into an open project showcase.",
-      link: "https://luma.com/8dqvsr1o",
-    },
     {
       title: "Degrees of Freedom: Embodied AI Builders Night",
       date: "Mon, Dec 21",
       recommendation: "Sign up now",
-      summary: "Mission Robotics gives 141 builders three practical hours to debug grippers, policies, simulations, and hardware together.",
+      summary: "Mission Robotics gives 250 builders three practical hours to debug grippers, policies, simulations, and hardware together; the room is full, with a waitlist open.",
       link: "https://luma.com/mission-915y",
+    },
+    {
+      title: "Christmas Party Edition of the Future of Compilers and Programming Languages",
+      date: "Mon, Dec 21",
+      recommendation: "Sign up now",
+      summary: "A 77-person working group asks what compilers, code, and chip architectures should become when LLMs maintain software.",
+      link: "https://luma.com/vs04jkuu",
+    },
+    {
+      title: "bye bye arc browser",
+      date: "Mon, Dec 21",
+      recommendation: "Consider",
+      summary: "An 86-person product-community send-off at tiat gives Arc users a specific, non-sales room to compare what the browser changed and what comes next.",
+      link: "https://luma.com/byearc",
     },
   ],
   days: [
     {
-      date: "Friday, December 18",
-      verdict: "Robotics demos, a builder showcase, and a public-data lecture make the strongest night of the window",
-      note: "Mission Robotics is the highest-signal room but is full and waitlist-only. c0mpiled is the best open builder option, while the Public Data Cultures talk offers a more academic discussion of data and infrastructure.",
-      events: [
-        card("Ugly Sweater Robot Holiday Party @ Mission Robotics", "6:00 PM - 9:00 PM PT", "Mission Robotics, private Mission District address", "Mission Robotics, Tech Makers, and CoreWeave", "Local robotics teams bring live projects and short demos, with CoreWeave Robotics Tech Lead Anu Vatsa opening the night before the community showcase.", "383 visible attendees, a dedicated robotics venue, a named technical sponsor, and actual hardware demos turn the holiday framing into a high-signal embodied-AI room.", "Event full; join the waitlist. The exact address is disclosed to accepted guests.", "https://luma.com/mission-ugly-sweater", "8.1/10", "Sign up now"),
-        card("c0mpiled: Video Game Showcase!", "5:00 PM - 10:00 PM PT", "Transpose Platform, 27 S Park St, Suite 100", "c0mpiled and Transpose Platform", "A builder-focused software, AI, and design community gathers to share playable projects, prototypes, and experiments rather than sit through a generic holiday mixer.", "58 visible attendees, a ship-first community, a concrete showcase format, and a full evening at a technical workspace provide strong maker signal.", "Registration is open with approval. Dinner, drinks, and snacks are included.", "https://luma.com/8dqvsr1o", "7.8/10", "Sign up now"),
-        card("Public Data Cultures", "7:00 PM - 9:00 PM PT", "tiat, 151 Powell St", "tiat and Jonathan W. Y. Gray", "King's College London researcher and Public Data Lab co-founder Jonathan Gray gives a focused talk on data as cultural material, digital methods, public participation, and critical infrastructure, followed by discussion.", "A named infrastructure scholar, prepared material, and a discussion-first creative-technology venue provide credible intellectual depth even though attendance is hidden.", "Tickets are available by donation or standard admission. This is a data-and-society lecture, not an applied-AI builder meetup.", "https://luma.com/tiat-w8pi", "7.2/10", "Consider"),
-      ],
-    },
-    {
-      date: "Saturday, December 19",
-      verdict: "A research-dense robot-foundation-model reading club starts an hour too early",
-      note: "The content and room are excellent, but the 2:00 PM start is outside the preferred weekend window. It stays visible as the day's best available option rather than being promoted as an evening recommendation.",
-      events: [
-        card("Saturday Robotics Reading Club 42: Spatial Intelligence for Robot Foundation Models", "2:00 PM - 5:00 PM PT; talks start 2:30 PM", "Assembly SF, San Francisco", "Saturday Robotics, Junfan Zhu, Haoquan Fang, and Yuze Zhu", "Stanford, NVIDIA, and Berkeley researchers go deep on MolmoAct, MolmoAct2, SAM2Act, BridgeVLA, spatial memory, and mechanistic understanding for robot policies, followed by a paper roundtable.", "94 visible attendees, two named research keynotes, concrete benchmarks, and a recurring research-first community create exceptional physical-AI substance.", "Registration is open. The 2:00 PM start is an hour earlier than the preferred weekend window, so this is listed only as the day's best available option.", "https://luma.com/mt349nb5", "6.4/10", "Not recommended - best available"),
-      ],
-    },
-    {
       date: "Sunday, December 20",
-      verdict: "An advanced context-engineering guild is substantive but early and very small",
-      note: "The material is directly on target for experienced coding-agent practitioners, but the 2:00 PM start and 11-person room keep it below the Consider floor.",
+      verdict: "An advanced context-engineering guild is substantive but starts an hour early",
+      note: "The material is directly on target for experienced coding-agent practitioners, and the room has grown quickly to 25 people. The 2:00 PM start and attendance below the usual floor still keep it just under Consider.",
       events: [
-        card("Context Engineering Guild of San Francisco: December Edition", "2:00 PM - 4:00 PM PT", "Private address, San Francisco", "Context Engineering Guild of San Francisco", "Advanced LLM-coding practitioners review the month's changes in orchestration, context engineering, agentic workflows, and tools, then compare working setups on their own laptops.", "Eleven visible attendees, an explicitly advanced audience, a lecture-plus-guided-discussion format, and strong topic fit provide real substance despite the small room.", "Registration is open with approval. The early start and attendance below the usual floor make this only the day's marginal best available option.", "https://luma.com/8l4sd60c", "6.4/10", "Not recommended - best available"),
+        card("Context Engineering Guild of San Francisco: December Edition", "2:00 PM - 4:00 PM PT", "Private Bernal Heights address, San Francisco", "Context Engineering Guild of San Francisco", "Advanced LLM-coding practitioners review the month's changes in orchestration, context engineering, agentic workflows, and tools, then compare working setups on their own laptops.", "Twenty-five visible attendees, an explicitly advanced audience, a lecture-plus-guided-discussion format, and strong topic fit provide real substance despite the still-small room.", "Registration is open with approval. The early start and attendance below the usual floor make this only the day's best available option.", "https://luma.com/8l4sd60c", "6.4/10", "Not recommended - best available"),
       ],
     },
     {
       date: "Monday, December 21",
-      verdict: "Hands-on embodied AI and compiler systems create the last truly strong technical night before the holiday",
-      note: "Degrees of Freedom is the practical pick for builders with hardware, simulations, or robot policies. The compiler working group offers the stronger prepared discussion on how AI changes code, architectures, and software engineering.",
+      verdict: "Embodied AI, compiler systems, and a focused browser community create the window's strongest night",
+      note: "Degrees of Freedom is the practical pick, but it is now full and waitlist-only. The compiler working group offers a prepared systems discussion, while tiat's Arc send-off is the lighter product-community option.",
       events: [
-        card("Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics", "6:00 PM - 9:00 PM PT", "Mission Robotics, private Mission District address", "Mission Robotics", "Builders bring grippers, simulations, policies, and software to work side by side, troubleshoot with peers, and close with a show-what-moved demo round.", "141 visible attendees, a dedicated robotics workspace, a recurring embodied-AI community, and three hours of hands-on building create the strongest practical room of the night.", "Registration is open and free. The exact address is disclosed to registered attendees.", "https://luma.com/mission-915y", "8.5/10", "Sign up now"),
-        card("Christmas Party Edition of the Future of Compilers and Programming Languages", "7:00 PM - 10:00 PM PT", "Private Clarendon Heights address", "Intelligent Machine Guild and AGI House OPS", "A recurring working group asks how compilers, source code, and software engineering should change when LLMs write and maintain code, extending into spatial fabrics, 3D chip stacking, photonics, and statistical computing.", "67 visible attendees, seven named hosts, a recurring technical format, and a sharply scoped systems agenda outweigh the holiday-party framing.", "Registration is open with approval. The exact address is released to accepted attendees.", "https://luma.com/vs04jkuu", "8.1/10", "Sign up now"),
+        card("Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics", "6:00 PM - 9:00 PM PT", "Mission Robotics, private Mission District address", "Mission Robotics", "Builders bring grippers, simulations, policies, and software to work side by side, troubleshoot with peers, and close with a show-what-moved demo round.", "250 visible attendees, a dedicated robotics workspace, a recurring embodied-AI community, and three hours of hands-on building create the strongest practical room of the night.", "Event full; join the waitlist. The exact address is disclosed to accepted attendees.", "https://luma.com/mission-915y", "8.5/10", "Sign up now"),
+        card("Christmas Party Edition of the Future of Compilers and Programming Languages", "7:00 PM - 10:00 PM PT", "Private Clarendon Heights address", "Intelligent Machine Guild and AGI House OPS", "A recurring working group asks how compilers, source code, and software engineering should change when LLMs write and maintain code, extending into spatial fabrics, 3D chip stacking, photonics, and statistical computing.", "77 visible attendees, seven named hosts, a recurring technical format, and a sharply scoped systems agenda outweigh the holiday-party framing.", "Registration is open with approval. The exact address is released to accepted attendees.", "https://luma.com/vs04jkuu", "8.1/10", "Sign up now"),
+        card("bye bye arc browser", "6:00 PM - 9:00 PM PT", "tiat, 151 Powell St", "tiat, ash, and Kay Zeng", "Arc users gather on the eve of the browser's shutdown to compare what they will miss, where they are moving, and which product ideas deserve to survive.", "86 visible attendees, a specific product-community premise, and a creative-technology venue make this more focused than a generic holiday mixer, even without a formal talk.", "Registration is open. This is a community send-off, not a technical workshop.", "https://luma.com/byearc", "6.7/10", "Consider"),
       ],
     },
     {
@@ -141,7 +124,7 @@ window.plannerData = {
       verdict: "A tiny Romanian tech-community social is the marginal best available room",
       note: "This is explicitly drinks and conversation with no presentations, panels, or sponsors. It remains visible only because the alternative in-scope listing was a beginner game-development class.",
       events: [
-        card("Romanian Tech in SF: Last One of 2026 Drinks & Chat", "5:00 PM PT; end time not published", "Private Embarcadero address", "San Francisco Bay Area Romanian Tech Events", "Romanian engineers, founders, and operators still in the city meet for the community's final monthly after-hours conversation of the year.", "Three visible attendees and no technical program make this a very weak bet; the established identity-based technical community and sponsor-free format provide the only meaningful room signal.", "Registration is open with approval. There are no talks or demos; treat this only as a marginal tech-community social.", "https://luma.com/45ylkaih", "4.8/10", "Not recommended - best available"),
+        card("Romanian Tech in SF: Last One of 2026 Drinks & Chat", "5:00 PM PT; end time not published", "Private Embarcadero address", "San Francisco Bay Area Romanian Tech Events", "Romanian engineers, founders, and operators still in the city meet for the community's final monthly after-hours conversation of the year.", "Eleven visible attendees and no technical program make this a weak bet; the established identity-based technical community and sponsor-free format provide the only meaningful room signal.", "Registration is open with approval. There are no talks or demos; treat this only as a marginal tech-community social.", "https://luma.com/45ylkaih", "5.1/10", "Not recommended - best available"),
       ],
     },
     {
@@ -157,7 +140,21 @@ window.plannerData = {
       verdict: "An indie-game showcase and playtest night is the marginal New Year's Day option",
       note: "Showcase Showdown is gaming-heavy rather than AI-focused, but developers can demo work, collect playtest feedback, and meet the people building the games on display.",
       events: [
-        card("Showcase Showdown", "7:00 PM - 11:59 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace and LX", "Indie game developers set up playable projects, gather direct feedback, and share work alongside a recurring fighting-game tournament.", "A developer-demo and public playtesting format at a long-running hackerspace creates real maker signal, though attendance is hidden and the night is primarily gaming rather than AI.", "Free and open to the public. Meetup currently says the location needs confirmation, while the event description specifies Noisebridge at 272 Capp St.", "https://www.meetup.com/noisebridge/events/dkgxwtykccbcb/", "6.2/10", "Not recommended - best available"),
+        card("Showcase Showdown", "7:00 PM - 11:59 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace and LX", "Indie game developers set up playable projects, gather direct feedback, and share work alongside a recurring fighting-game tournament.", "A developer-demo and public playtesting format at a long-running hackerspace creates real maker signal, though attendance is hidden and the night is primarily gaming rather than AI.", "Free and open to the public. Meetup currently says the location needs confirmation, while the event description specifies Noisebridge at 272 Capp St.", "https://www.meetup.com/noisebridge/events/317806524/", "6.2/10", "Not recommended - best available"),
+      ],
+    },
+    {
+      date: "Saturday, January 2",
+      verdict: "Open night",
+      note: "",
+      events: [],
+    },
+    {
+      date: "Sunday, January 3",
+      verdict: "A newly listed project-first builder night is the credible late-window option",
+      note: "The Commons and Rally offer a concrete deep-work and share-back format rather than a mixer. Attendance is still tiny because the listing is new, so this uses the explicit new-listing exception.",
+      events: [
+        card("Builders Night", "6:30 PM - 9:00 PM PT", "The Commons, 540 Laguna St", "The Commons, Lee Flannery, and Rally SF", "People bring software, hardware, research, design, or creative projects for an opening intention, a 95-minute deep-work sprint, and a closing show-what-you-built round.", "A repeat community workspace, an explicit no-networking norm, and Rally's AI-builder affiliation create credible room signal despite only one visible attendee on the newly posted page.", "Registration is open. The listing is new, so the one-person count is treated as an early-signup exception rather than an established-room signal.", "https://luma.com/the-cvw3", "6.6/10", "Consider"),
       ],
     },
   ],
