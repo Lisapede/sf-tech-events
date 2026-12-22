@@ -12,49 +12,39 @@ const card = (
 ) => ({ title, time, venue, host, why, signal, notes, link, score, recommendation });
 
 window.plannerData = {
-  checkedAt: "December 21, 2026 at 12:32 PM PT",
-  updatedAt: "December 21, 2026",
-  windowLabel: "December 21, 2026 → January 4, 2027",
+  checkedAt: "December 22, 2026 at 3:01 AM PT",
+  updatedAt: "December 22, 2026",
+  windowLabel: "December 22, 2026 → January 5, 2027",
   featured: [
     {
-      title: "Degrees of Freedom: Embodied AI Builders Night",
-      date: "Mon, Dec 21",
-      recommendation: "Sign up now",
-      summary: "Mission Robotics gives 250 builders three practical hours to debug grippers, policies, simulations, and hardware together; the room is full, with a waitlist open.",
-      link: "https://luma.com/mission-915y",
+      title: "The Ageless Brain: Livewired for Longevity",
+      date: "Tue, Jan 5",
+      recommendation: "Consider",
+      summary: "Stanford neuroscientist David Eagleman explores brains, AI, neuro-engineering, and consciousness with a 130-person audience at W San Francisco.",
+      link: "https://luma.com/theagelessbrain",
     },
     {
-      title: "Rattle Research & Development Meeting",
-      date: "Mon, Dec 21",
-      recommendation: "Sign up now",
-      summary: "A 48-person proof-systems room pairs an architecture walkthrough of Anthropic's Rattle preview with a live parser-and-SIMD verification jam.",
-      link: "https://luma.com/xunrubmk",
+      title: "ARENA Technical AI Safety Study Group",
+      date: "Tue, Dec 22",
+      recommendation: "Consider",
+      summary: "Thirty-three people are registered for self-paced, laptop-open work through the ARENA technical AI-safety curriculum at Mox.",
+      link: "https://luma.com/wn0cvtvh",
     },
     {
-      title: "Christmas Party Edition of the Future of Compilers and Programming Languages",
-      date: "Mon, Dec 21",
-      recommendation: "Sign up now",
-      summary: "An 87-person working group asks what compilers, code, and chip architectures should become when LLMs maintain software.",
-      link: "https://luma.com/vs04jkuu",
+      title: "Builders Night",
+      date: "Sun, Jan 3",
+      recommendation: "Consider",
+      summary: "The Commons and Rally offer a focused build sprint and share-back for software, hardware, research, and creative projects.",
+      link: "https://luma.com/the-cvw3",
     },
   ],
   days: [
     {
-      date: "Monday, December 21",
-      verdict: "Embodied AI, verified systems, and compiler futures create the window's strongest night",
-      note: "Degrees of Freedom is the practical robotics pick but is full and waitlist-only. Rattle offers the deepest hands-on systems program, while the compiler working group tackles architecture and code in an LLM-maintained world.",
-      events: [
-        card("Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics", "6:00 PM - 9:00 PM PT", "Mission Robotics, private Mission District address", "Mission Robotics", "Builders bring grippers, simulations, policies, and software to work side by side, troubleshoot with peers, and close with a show-what-moved demo round.", "250 visible attendees, a dedicated robotics workspace, a recurring embodied-AI community, and three hours of hands-on building create the strongest practical room of the night.", "Event full; join the waitlist. The exact address is disclosed to accepted attendees.", "https://luma.com/mission-915y", "8.5/10", "Sign up now"),
-        card("Rattle Research & Development Meeting", "5:00 PM - 7:45 PM PT", "Private Alamo Square address, San Francisco", "Rattle Community, Pat Santiago, Victoria, and Daniel Morgan", "An architecture walkthrough traces Anthropic's Rattle research preview from MIR through the AnTT proof assistant to executable x86, followed by lightning talks and a live parser-or-SIMD verification jam.", "Forty-eight visible attendees, open-source project maintainers, preconfigured sandboxes, and a concrete proof-engineering agenda create a rare hands-on systems room.", "Registration is open with approval. The exact address is released to accepted attendees.", "https://luma.com/xunrubmk", "8.3/10", "Sign up now"),
-        card("Christmas Party Edition of the Future of Compilers and Programming Languages", "7:00 PM - 10:00 PM PT", "Private Clarendon Heights address", "Intelligent Machine Guild and AGI House OPS", "A recurring working group asks how compilers, source code, and software engineering should change when LLMs write and maintain code, extending into spatial fabrics, 3D chip stacking, photonics, and statistical computing.", "Eighty-seven visible attendees, seven named hosts, a recurring technical format, and a sharply scoped systems agenda outweigh the holiday-party framing.", "Registration is open with approval. The exact address is released to accepted attendees.", "https://luma.com/vs04jkuu", "8.1/10", "Sign up now"),
-      ],
-    },
-    {
       date: "Tuesday, December 22",
-      verdict: "A small technical AI-safety study group is credible but already sold out",
+      verdict: "A small technical AI-safety study group is credible and currently open",
       note: "ARENA clears the attendance floor and offers real curriculum work at an established AI community venue. The session is self-directed rather than instructor-led, keeping it in Consider rather than Sign up now.",
       events: [
-        card("ARENA Technical AI Safety Study Group", "5:30 PM PT; end time not published", "Mox, 1680 Mission St", "Will Ye and Adi Baradwaj", "Participants bring laptops and work independently through ARENA's technical AI-safety curriculum alongside peers, comparing exercises and keeping each other accountable.", "Thirty-two visible attendees, hands-on technical material, and Mox's established AI-community room clear the normal credibility floor despite the loose facilitation.", "Sold out with no waitlist shown. The session is self-directed and not instructor-led.", "https://luma.com/wn0cvtvh", "6.8/10", "Consider"),
+        card("ARENA Technical AI Safety Study Group", "5:30 PM - 7:30 PM PT", "Mox, 1680 Mission St", "Will Ye and Adi Baradwaj", "Participants bring laptops and work independently through ARENA's technical AI-safety curriculum alongside peers, comparing exercises and keeping each other accountable.", "Thirty-three visible attendees, hands-on technical material, and Mox's established AI-community room clear the normal credibility floor despite the loose facilitation.", "Registration is open. The session is self-directed and not instructor-led.", "https://luma.com/wn0cvtvh", "6.8/10", "Consider"),
       ],
     },
     {
@@ -155,6 +145,14 @@ window.plannerData = {
       note: "Noisebridge provides a concrete lesson, demo, exercises, and troubleshooting format on an otherwise empty holiday-observed Monday. The two-person early count keeps it below Consider.",
       events: [
         card("All things software infrastructure", "7:00 PM - 8:30 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace and Loren M.", "A recurring open workshop covers software infrastructure through a lesson or demo, questions, readings, exercises, and collaborative troubleshooting; attendees are encouraged to bring a laptop.", "Noisebridge's durable technical community and a hands-on agenda provide real grassroots signal, but only two people are currently shown and the exact weekly topic is not published.", "Free recurring workshop. The current attendance is far below the normal floor, so treat this only as the day's best-available option.", "https://www.meetup.com/noisebridge/events/xvzbjtykccbgb/", "6.0/10", "Not recommended - best available"),
+      ],
+    },
+    {
+      date: "Tuesday, January 5",
+      verdict: "A Stanford neuroscientist anchors a credible brain, AI, and neuro-engineering conversation",
+      note: "David Eagleman's named program and a 130-person audience make this the strongest room on an otherwise thin Tuesday. The longevity framing and sponsor mix keep it in Consider rather than Sign up now.",
+      events: [
+        card("The Ageless Brain: Livewired for Longevity ft. Dr. David Eagleman", "5:00 PM PT; public end time not published", "W San Francisco, 181 3rd St", "Silicon Zombies and Dr. David Eagleman", "A live conversation with the Stanford neuroscientist examines livewired brains, neuro-engineering, sensory expansion, cognitive longevity, consciousness, and what remains distinctly human as intelligence becomes less exclusively biological.", "One hundred thirty visible attendees, a named Stanford researcher, an official speaker-calendar listing, and a structured 6:00 PM program provide credible room signal despite the broader longevity positioning.", "Registration is open. Guests arrive at 5:00 PM and the conversation begins at 6:00 PM; a private dinner follows at 7:30 PM for invited participants.", "https://luma.com/theagelessbrain", "7.4/10", "Consider"),
       ],
     },
   ],
