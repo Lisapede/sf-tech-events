@@ -12,64 +12,44 @@ const card = (
 ) => ({ title, time, venue, host, why, signal, notes, link, score, recommendation });
 
 window.plannerData = {
-  checkedAt: "December 22, 2026 at 3:01 AM PT",
-  updatedAt: "December 22, 2026",
-  windowLabel: "December 22, 2026 → January 5, 2027",
+  checkedAt: "December 24, 2026 at 8:50 AM PT",
+  updatedAt: "December 24, 2026",
+  windowLabel: "December 24, 2026 → January 7, 2027",
   featured: [
     {
-      title: "The Ageless Brain: Livewired for Longevity",
+      title: "Bay Area Frontier Research Club #36: Autonomous AI Research",
+      date: "Wed, Jan 6",
+      recommendation: "Sign up now",
+      summary: "Request approval for dinner at SignalFire. Researchers from Meta and Patronus AI will discuss how to measure whether agents can conduct AI research end to end.",
+      link: "https://luma.com/the-jqj5",
+    },
+    {
+      title: "Retro Gaming with Voice AI",
+      date: "Wed, Jan 6",
+      recommendation: "Sign up now",
+      summary: "Bring a laptop to Deepgram and build a game that takes spoken commands, updates its world with an LLM and talks back. Registration is open.",
+      link: "https://luma.com/r2wpqpe0",
+    },
+    {
+      title: "The Ageless Brain with Dr. David Eagleman",
       date: "Tue, Jan 5",
       recommendation: "Consider",
-      summary: "Stanford neuroscientist David Eagleman explores brains, AI, neuro-engineering, and consciousness with a 130-person audience at W San Francisco.",
+      summary: "David Eagleman discusses brain plasticity and AI at W San Francisco. Arrive at 5 PM for the 6 PM conversation. The private dinner requires a separate ticket.",
       link: "https://luma.com/theagelessbrain",
-    },
-    {
-      title: "ARENA Technical AI Safety Study Group",
-      date: "Tue, Dec 22",
-      recommendation: "Consider",
-      summary: "Thirty-three people are registered for self-paced, laptop-open work through the ARENA technical AI-safety curriculum at Mox.",
-      link: "https://luma.com/wn0cvtvh",
-    },
-    {
-      title: "Builders Night",
-      date: "Sun, Jan 3",
-      recommendation: "Consider",
-      summary: "The Commons and Rally offer a focused build sprint and share-back for software, hardware, research, and creative projects.",
-      link: "https://luma.com/the-cvw3",
     },
   ],
   days: [
     {
-      date: "Tuesday, December 22",
-      verdict: "A small technical AI-safety study group is credible and currently open",
-      note: "ARENA clears the attendance floor and offers real curriculum work at an established AI community venue. The session is self-directed rather than instructor-led, keeping it in Consider rather than Sign up now.",
-      events: [
-        card("ARENA Technical AI Safety Study Group", "5:30 PM - 7:30 PM PT", "Mox, 1680 Mission St", "Will Ye and Adi Baradwaj", "Participants bring laptops and work independently through ARENA's technical AI-safety curriculum alongside peers, comparing exercises and keeping each other accountable.", "Thirty-three visible attendees, hands-on technical material, and Mox's established AI-community room clear the normal credibility floor despite the loose facilitation.", "Registration is open. The session is self-directed and not instructor-led.", "https://luma.com/wn0cvtvh", "6.8/10", "Consider"),
-      ],
-    },
-    {
-      date: "Wednesday, December 23",
-      verdict: "A company-hosted tech holiday social is the day's marginal best available option",
-      note: "Casco and primitive.dev provide a legitimate engineering and security-company room, but there is no prepared technical program. It is visible only because stronger AI and tech options did not survive the date-level audit.",
-      events: [
-        card("A Very Merry Shipmas: SF Tech Holiday Party", "6:00 PM - 9:00 PM PT", "Casco, 670 5th St", "Casco and primitive.dev", "Engineers, security practitioners, founders, and friends still in the city gather at Casco's office for a low-key year-end social hosted by two technical companies.", "A real software-and-security host pair and an office setting provide more room signal than a generic public mixer, but attendance is hidden and no talk, demo, or workshop is scheduled.", "Registration is open with approval. Treat this as a marginal company-community social, not an AI recommendation.", "https://luma.com/eofnql7c", "5.6/10", "Not recommended - best available"),
-      ],
-    },
-    {
       date: "Thursday, December 24",
-      verdict: "An electronics-driven open mic is the marginal Christmas Eve option",
-      note: "Noisebridge's monthly program is more electronic-music performance than AI meetup, but participants bring the hardware, software, and custom instruments behind their work.",
-      events: [
-        card("Resident Electronics Monthly Meetup", "8:00 PM - 10:00 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace and Franck Martin", "An electronic-music open mic gives builders a stage for live sets and the synthesizers, controllers, signal chains, software, and embedded hardware behind them.", "Noisebridge's long-running hacker community and a recurring show-and-tell format provide real grassroots electronics signal, though there is no prepared technical talk.", "Free recurring meetup. Treat this as a marginal hardware-and-creative-coding option, not a mainstream AI recommendation.", "https://www.meetup.com/noisebridge/events/317711059/", "5.7/10", "Not recommended - best available"),
-      ],
+      verdict: "Open night",
+      note: "",
+      events: [],
     },
     {
       date: "Friday, December 25",
-      verdict: "A community potluck is the marginal Christmas Day option",
-      note: "The listing has no technical program, but it is the only SF tech-community gathering found for Christmas Day and is framed around a shared meal rather than pitches or fundraising.",
-      events: [
-        card("Christmas Dinner", "5:30 PM PT; end time not published", "Entertainment Lounge, 185 Channel St", "Rani Cordova So", "A Christmas Day potluck brings local tech-community members together over a shared dinner; hosts provide salmon and lechon while guests bring an appetizer, side, or dessert.", "A communal, non-pitch format provides a small amount of room signal, but there is no technical agenda or established organizer reputation to evaluate.", "RSVP through the Partiful page. Treat this only as a marginal holiday-community option, not an AI recommendation.", "https://partiful.com/e/jww7XHy1ehkPJywQOcC4", "5.2/10", "Not recommended - best available"),
-      ],
+      verdict: "Open night",
+      note: "",
+      events: [],
     },
     {
       date: "Saturday, December 26",
@@ -79,50 +59,48 @@ window.plannerData = {
     },
     {
       date: "Sunday, December 27",
-      verdict: "A tiny demo-first hacker-house dinner is the marginal late-window option",
-      note: "Accelr8 is far below the normal attendance floor and its audience may skew founder-heavy, but the evening requires concrete five-minute demos rather than generic networking.",
-      events: [
-        card("Accelr8 Dinner + Demo Night", "7:00 PM - 9:00 PM PT", "Private hacker house, San Francisco", "ACCELR8 Hacker House", "Participants share five-minute demos of a personal site, new app, hobby project, or the week's technical progress after a home-cooked dinner.", "Six visible attendees and a founder-oriented host make this a weak room-quality bet; the recurring demo-first format at least expects attendees to show real work.", "Registration is open with approval. Treat this as a marginal best-available option; the exact address is disclosed to accepted guests.", "https://luma.com/accelr8-0zf3", "5.8/10", "Not recommended - best available"),
-      ],
+      verdict: "Open night",
+      note: "",
+      events: [],
     },
     {
       date: "Monday, December 28",
-      verdict: "A grassroots infrastructure workshop is the day's marginal best option",
-      note: "Noisebridge offers an open lesson, demo, and troubleshooting format for software infrastructure. Attendance and the exact weekly topic remain loose.",
+      verdict: "Consider a working session on formal verification",
+      note: "Bring a claim you want to prove or a Lean project that needs a second pair of eyes.",
       events: [
-        card("All things software infrastructure", "7:00 PM - 8:30 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace", "A recurring open workshop covers software infrastructure through short lessons, demos, questions, readings, exercises, and collaborative troubleshooting; attendees are encouraged to bring a laptop.", "Noisebridge's long-running technical community and hands-on format provide credible grassroots signal, though attendance and topic depth depend on the people who show up.", "Free recurring workshop. Attendance is hidden, so this remains a marginal best-available option.", "https://www.meetup.com/noisebridge/events/xvzbjtyjcqblc/", "6.2/10", "Not recommended - best available"),
+        card("SF Lean Group", "7:00–9:00 PM PT", "Mox, 1680 Mission St", "SF Lean Group", "A short talk leads into discussion and group work with the Lean proof assistant. Ask how people check the proofs their coding agents generate.", "The group brings software engineers and researchers together. Past sessions covered systems programming and formal proofs in biology. Attendance is hidden.", "The group posts a weekly Monday schedule. Confirm the holiday session and get the door code in Discord. The main discussion lasts about an hour.", "https://sflean.group/", "6.8/10", "Consider"),
       ],
     },
     {
       date: "Tuesday, December 29",
-      verdict: "A hackerspace community meeting is the marginal late-window option",
-      note: "Noisebridge's weekly meeting is governance rather than a prepared technical program. It is the only in-person SF tech gathering that survives the date's AI, tech, city, and organizer checks.",
+      verdict: "A short visit to the Mission’s hackerspace",
+      note: "This half-hour meeting is most useful if you want to find a local hardware or software project to join.",
       events: [
-        card("Noisebridge Weekly Meeting", "7:00 PM - 7:30 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace", "Newcomers meet members, hear announcements, learn how the volunteer-run hackerspace operates, and participate in community decisions about projects and the space.", "Noisebridge is a durable grassroots technical community, but this specific session is a short open meeting rather than a talk, workshop, or builder program.", "Free and open to the public. Treat this only as a marginal best-available tech-community option.", "https://noisebridge.net/meeting", "5.0/10", "Not recommended - best available"),
+        card("Noisebridge Hackerspace Meeting", "7:00–7:30 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace", "Members discuss proposals, volunteer needs and decisions about the shared workshop. Bring a question about a project or working group.", "The hackerspace has an active engineering community. The agenda focuses on running the space, and the meeting has no public headcount.", "Free and open to visitors. The city calendar lists December 29 from the regular Tuesday schedule. Confirm with Noisebridge before traveling.", "https://www.securitycalendar.com/san-francisco-ca.html#:~:text=Tue%2C%20Dec%2029%2C%202026", "5.2/10", "Not recommended - best available"),
       ],
     },
     {
       date: "Wednesday, December 30",
-      verdict: "A tiny Romanian tech-community social is the marginal best available room",
-      note: "This is explicitly drinks and conversation with no presentations, panels, or sponsors. It remains visible only because the alternative in-scope listing was a beginner game-development class.",
+      verdict: "A hands-on lab for motion tracking and sensors",
+      note: "Kinetech brings hardware and software into a dance studio. Go if you want to see how a prototype responds to human movement.",
       events: [
-        card("Romanian Tech in SF: Last One of 2026 Drinks & Chat", "5:00 PM PT; end time not published", "Private Embarcadero address", "San Francisco Bay Area Romanian Tech Events", "Romanian engineers, founders, and operators still in the city meet for the community's final monthly after-hours conversation of the year.", "Eleven visible attendees and no technical program make this a weak bet; the established identity-based technical community and sponsor-free format provide the only meaningful room signal.", "Registration is open with approval. There are no talks or demos; treat this only as a marginal tech-community social.", "https://luma.com/45ylkaih", "5.1/10", "Not recommended - best available"),
+        card("Dance & Tech Open Lab", "7:00 PM PT", "Kinetech Arts studio, San Francisco", "Kinetech Arts", "Dancers and engineers test motion capture, wearable sensors and projections that respond to movement in real time.", "Kinetech has hosted more than 125 labs. The weekly program gives hardware builders a chance to test with performers. Attendance is hidden.", "The organizer lists Wednesdays at 7 PM. Confirm the December 30 session and studio address before going.", "https://kinetech.org/", "6.2/10", "Not recommended - best available"),
       ],
     },
     {
       date: "Thursday, December 31",
-      verdict: "A robot-centered New Year's Eve party is the marginal physical-AI option",
-      note: "This is a large social night, not a conference or demo program, and the venue and final lineup are still being formed. The physical robots and robotics-team audience keep it barely in scope.",
+      verdict: "Robots on the runway for New Year’s Eve",
+      note: "The planned show brings robotics teams and their machines together. The organizer is collecting interest for a separate guest list.",
       events: [
-        card("NYE 2027 SF Robot Party & Live Stream", "8:00 PM PT - after midnight", "Venue to be announced, San Francisco", "SF Society, Ben Holfeld, and Robert the Robot", "Robotics teams, creators, and guests bring robots into a futuristic New Year's Eve gathering with a robot runway, live-streamed channel launch, DJ set, and midnight countdown.", "Two hundred fifty-four visible attendees and actual robot guests provide some physical-AI signal, but the crowd also includes founders and investors and the night remains primarily a social production.", "Interest list only; this is not a confirmed ticket, and the venue and final lineup remain to be announced. Treat it only as a marginal holiday option.", "https://luma.com/sfsociety-robot-party", "5.9/10", "Not recommended - best available"),
+        card("2027 NYE Robotics Show & Live Stream", "9:00 PM PT (proposed general admission)", "San Francisco, venue pending", "SF Society and Robert the Robot", "The proposed program includes a robot runway, photo sessions and a midnight countdown with Robert the Robot.", "The organizers list Unitree and AGIBOT among the robotics groups. The emphasis is on the party, and the 637 signups include stream viewers and prospective partners.", "Interest list only. In-person admission requires a separate invitation. Wait for the venue, schedule and guest list to be confirmed.", "https://luma.com/sfsociety-robot-party", "6.1/10", "Not recommended - best available"),
       ],
     },
     {
       date: "Friday, January 1",
-      verdict: "An indie-game showcase and playtest night is the marginal New Year's Day option",
-      note: "Showcase Showdown is gaming-heavy rather than AI-focused, but developers can demo work, collect playtest feedback, and meet the people building the games on display.",
+      verdict: "A first-Friday security meetup",
+      note: "San Francisco’s 2600 group offers an informal place to compare notes with people who work on systems and security.",
       events: [
-        card("Showcase Showdown", "7:00 PM - 11:59 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace and LX", "Indie game developers set up playable projects, gather direct feedback, and share work alongside a recurring fighting-game tournament.", "A developer-demo and public playtesting format at a long-running hackerspace creates real maker signal, though attendance is hidden and the night is primarily gaming rather than AI.", "Free and open to the public. Meetup currently says the location needs confirmation, while the event description specifies Noisebridge at 272 Capp St.", "https://www.meetup.com/noisebridge/events/317806524/", "6.2/10", "Not recommended - best available"),
+        card("San Francisco 2600 Meeting", "6:00 PM PT", "4 Embarcadero Center, ground floor by the information kiosk", "2600 San Francisco", "Bring a systems or security question to an open conversation with the local hacker community.", "2600 publishes a long-running first-Friday schedule. Attendance is hidden and the topic depends on who comes.", "Free. The monthly schedule falls on New Year’s Day. Confirm holiday access to the meeting point before leaving.", "https://www.2600.com/meetings/", "6.0/10", "Not recommended - best available"),
       ],
     },
     {
@@ -133,26 +111,45 @@ window.plannerData = {
     },
     {
       date: "Sunday, January 3",
-      verdict: "A newly listed project-first builder night is the credible late-window option",
-      note: "The Commons and Rally offer a concrete deep-work and share-back format rather than a mixer. Attendance is still tiny because the listing is new, so this uses the explicit new-listing exception.",
+      verdict: "A quiet evening to work on a prototype",
+      note: "The Commons sets aside 95 minutes to build, then gives everyone a chance to share progress.",
       events: [
-        card("Builders Night", "6:30 PM - 9:00 PM PT", "The Commons, 540 Laguna St", "The Commons, Lee Flannery, and Rally SF", "People bring software, hardware, research, design, or creative projects for an opening intention, a 95-minute deep-work sprint, and a closing show-what-you-built round.", "A repeat community workspace, an explicit no-networking norm, and Rally's AI-builder affiliation create credible room signal despite only one visible attendee on the newly posted page.", "Registration is open. The listing is new, so the one-person count is treated as an early-signup exception rather than an established-room signal.", "https://luma.com/the-cvw3", "6.6/10", "Consider"),
+        card("Builders Night", "6:30–9:00 PM PT", "The Commons, 540 Laguna St", "The Commons and Rally SF", "Bring a software, hardware or research project. The closing round gives you time to show a result or ask for help with a specific problem.", "Rally’s AI community and the project format give the evening a technical focus, though the group also welcomes creative work.", "Registration is open. This new listing showed one person going when first spotted on December 20 and still shows one. Check the turnout before making the trip.", "https://luma.com/the-cvw3", "5.8/10", "Not recommended - best available"),
       ],
     },
     {
       date: "Monday, January 4",
-      verdict: "A grassroots infrastructure workshop is the marginal best available room",
-      note: "Noisebridge provides a concrete lesson, demo, exercises, and troubleshooting format on an otherwise empty holiday-observed Monday. The two-person early count keeps it below Consider.",
+      verdict: "Consider a technical Monday at Mox",
+      note: "The first Monday of the year is a chance to compare approaches to AI-assisted coding with people who work on formal verification.",
       events: [
-        card("All things software infrastructure", "7:00 PM - 8:30 PM PT", "Noisebridge, 272 Capp St", "Noisebridge Hackerspace and Loren M.", "A recurring open workshop covers software infrastructure through a lesson or demo, questions, readings, exercises, and collaborative troubleshooting; attendees are encouraged to bring a laptop.", "Noisebridge's durable technical community and a hands-on agenda provide real grassroots signal, but only two people are currently shown and the exact weekly topic is not published.", "Free recurring workshop. The current attendance is far below the normal floor, so treat this only as the day's best-available option.", "https://www.meetup.com/noisebridge/events/xvzbjtykccbgb/", "6.0/10", "Not recommended - best available"),
+        card("SF Lean Group", "7:00–9:00 PM PT", "Mox, 1680 Mission St", "SF Lean Group", "Work through a proof or programming problem with other Lean users after the group’s weekly talk and discussion.", "The community spans computer science, math and engineering. Recent speakers have presented their own systems and research. Attendance is hidden.", "The organizer lists Mondays at 7 PM. Check Discord for the January 4 topic, door code and any schedule changes. Allow one to two hours.", "https://sflean.group/", "6.8/10", "Consider"),
       ],
     },
     {
       date: "Tuesday, January 5",
-      verdict: "A Stanford neuroscientist anchors a credible brain, AI, and neuro-engineering conversation",
-      note: "David Eagleman's named program and a 130-person audience make this the strongest room on an otherwise thin Tuesday. The longevity framing and sponsor mix keep it in Consider rather than Sign up now.",
+      verdict: "Consider Eagleman’s talk or the AI safety waitlist",
+      note: "Eagleman starts at 6 PM. The overlapping session at Mox asks AI Safety SF members to develop projects together.",
       events: [
-        card("The Ageless Brain: Livewired for Longevity ft. Dr. David Eagleman", "5:00 PM PT; public end time not published", "W San Francisco, 181 3rd St", "Silicon Zombies and Dr. David Eagleman", "A live conversation with the Stanford neuroscientist examines livewired brains, neuro-engineering, sensory expansion, cognitive longevity, consciousness, and what remains distinctly human as intelligence becomes less exclusively biological.", "One hundred thirty visible attendees, a named Stanford researcher, an official speaker-calendar listing, and a structured 6:00 PM program provide credible room signal despite the broader longevity positioning.", "Registration is open. Guests arrive at 5:00 PM and the conversation begins at 6:00 PM; a private dinner follows at 7:30 PM for invited participants.", "https://luma.com/theagelessbrain", "7.4/10", "Consider"),
+        card("The Ageless Brain with Dr. David Eagleman", "5:00 PM arrival, 6:00 PM talk PT", "W San Francisco, 181 3rd St", "Silicon Zombies", "Stanford neuroscientist David Eagleman explores how the brain adapts to new sensory inputs and what distinguishes human cognition from AI.", "152 people are listed. The speaker brings expertise in neural interfaces, though the conversation also covers longevity.", "General admission registration is open. The private dinner at 7:30 PM requires its own ticket and host approval.", "https://luma.com/theagelessbrain", "7.5/10", "Consider"),
+        card("Project-a-thon: Short Timelines", "6:30–8:30 PM PT", "Mox, 1680 Mission St", "AI Safety San Francisco", "Members compare forecasts for rapid AI progress and propose projects that could reduce catastrophic risks on short timelines.", "86 people are listed. A reading requirement gives participants a shared starting point for evaluating possible projects.", "Full. Join the waitlist if you’re an AI Safety SF member working on catastrophic risk. Read at least one linked piece beforehand.", "https://luma.com/aisafety-iq97", "7.2/10", "Consider"),
+      ],
+    },
+    {
+      date: "Wednesday, January 6",
+      verdict: "Sign up now for AI research or voice prototyping",
+      note: "Choose the research dinner for a discussion of agent evaluations or Deepgram for an evening of building and testing. The programs overlap.",
+      events: [
+        card("Bay Area Frontier Research Club #36: Autonomous AI Research", "5:30–8:30 PM PT", "SignalFire, San Francisco", "The Frontier Syndicate", "Researchers from Meta Superintelligence Labs and Patronus AI examine how well agents can run research experiments and how to evaluate their results.", "92 people are listed. The hosts send papers ahead of time and reserve most of the technical session for discussion with researchers and engineers.", "Host approval required. A light dinner starts at 5:30 PM and talks begin at 6:30 PM. Approved guests receive the address and reading material.", "https://luma.com/the-jqj5", "9.2/10", "Sign up now"),
+        card("Retro Gaming with Voice AI", "6:00–9:00 PM PT", "Deepgram Event Hub, 505 Howard St, Suite 100", "Deepgram Developer Relations", "Build a voice-controlled text adventure using speech recognition, an LLM game master and speech synthesis. Demo it to other participants.", "270 people are listed. Deepgram’s developer team hosts a working session where you can compare how other teams handle voice input and game state.", "Registration is open. Bring a laptop for the build and demo.", "https://luma.com/r2wpqpe0", "8.3/10", "Sign up now"),
+      ],
+    },
+    {
+      date: "Thursday, January 7",
+      verdict: "Consider live agent demos in the Mission",
+      note: "The automation meetup has the more technical program. Emergent’s evening for women in AI has a waitlist and a short product demo.",
+      events: [
+        card("AI Automation Agency Meetup", "7:30–9:00 PM PT", "AI Start Academy, 1769 15th St", "AI START Academy", "Builders run their agents and automations live. The audience can question how each workflow handles a real client task and where it still needs work.", "45 people are listed. The live demos give engineers a chance to inspect the implementation, though many examples come from a business workshop.", "Free registration is open for the in-person demo session. The separate workshop starts at 6 PM.", "https://luma.com/cqxyhby2", "6.9/10", "Consider"),
+        card("DIY Bracelet & Stress Ball Night for Women in AI", "6:00–7:45 PM PT", "San Francisco, address shared upon confirmation", "Emergent", "Emergent hosts a short product demo followed by a craft night for women working in AI and tech.", "The AI app company has 72 people listed. Most of the evening is set aside for crafts and conversation.", "Full. Join the waitlist for a place. The host shares the address with confirmed guests.", "https://luma.com/emergent-3009", "5.7/10", "Not recommended - best available"),
       ],
     },
   ],
