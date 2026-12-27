@@ -12,9 +12,9 @@ const card = (
 ) => ({ title, time, venue, host, why, signal, notes, link, score, recommendation });
 
 window.plannerData = {
-  checkedAt: "December 25, 2026 at 8:51 AM PT",
-  updatedAt: "December 25, 2026",
-  windowLabel: "December 25, 2026 → January 8, 2027",
+  checkedAt: "December 27, 2026 at 8:36 AM PT",
+  updatedAt: "December 27, 2026",
+  windowLabel: "December 27, 2026 → January 10, 2027",
   featured: [
     {
       title: "Bay Area Frontier Research Club #36: Autonomous AI Research",
@@ -39,18 +39,6 @@ window.plannerData = {
     },
   ],
   days: [
-    {
-      date: "Friday, December 25",
-      verdict: "Open night",
-      note: "",
-      events: [],
-    },
-    {
-      date: "Saturday, December 26",
-      verdict: "Open night",
-      note: "",
-      events: [],
-    },
     {
       date: "Sunday, December 27",
       verdict: "Open night",
@@ -94,7 +82,7 @@ window.plannerData = {
       verdict: "A first-Friday security meetup",
       note: "San Francisco’s 2600 group offers an informal place to compare notes with people who work on systems and security.",
       events: [
-        card("San Francisco 2600 Meeting", "6:00 PM PT", "4 Embarcadero Center, ground floor by the information kiosk", "2600 San Francisco", "Bring a systems or security question to an open conversation with the local hacker community.", "2600 publishes a long-running first-Friday schedule. Attendance is hidden and the topic depends on who comes.", "Free. The monthly schedule falls on New Year’s Day. Confirm holiday access to the meeting point before leaving.", "https://www.2600.com/meetings/", "6.0/10", "Not recommended - best available"),
+        card("San Francisco 2600 Meeting", "6:00 PM PT", "4 Embarcadero Center, ground floor by the information kiosk", "2600 San Francisco", "Bring a systems or security question to an open conversation with the local hacker community.", "2600 publishes a long-running first-Friday schedule. Attendance is hidden and the topic depends on who comes.", "Free. The city calendar lists January 1 from the monthly schedule. Confirm the holiday meeting and building access before going.", "https://www.2600.com/meetings/", "6.0/10", "Not recommended - best available"),
       ],
     },
     {
@@ -122,26 +110,27 @@ window.plannerData = {
       verdict: "Consider Eagleman’s talk or the AI safety waitlist",
       note: "Eagleman starts at 6 PM. The overlapping session at Mox asks AI Safety SF members to develop projects together.",
       events: [
-        card("The Ageless Brain with Dr. David Eagleman", "5:00 PM arrival, 6:00 PM talk PT", "W San Francisco, 181 3rd St", "Silicon Zombies", "Stanford neuroscientist David Eagleman explores how the brain adapts to new sensory inputs and what distinguishes human cognition from AI.", "159 people are listed. The speaker brings expertise in neural interfaces, though the conversation also covers longevity.", "General admission registration is open. The private dinner at 7:30 PM requires its own ticket and host approval.", "https://luma.com/theagelessbrain", "7.5/10", "Consider"),
+        card("The Ageless Brain with Dr. David Eagleman", "5:00 PM arrival, 6:00 PM talk PT", "W San Francisco, 181 3rd St", "Silicon Zombies", "Stanford neuroscientist David Eagleman explores how the brain adapts to new sensory inputs and what distinguishes human cognition from AI.", "173 people are listed. The speaker brings expertise in neural interfaces, though the conversation also covers longevity.", "General admission registration is open. The private dinner at 7:30 PM requires its own ticket and host approval.", "https://luma.com/theagelessbrain", "7.5/10", "Consider"),
         card("Project-a-thon: Short Timelines", "6:30–8:30 PM PT", "Mox, 1680 Mission St", "AI Safety San Francisco", "Members compare forecasts for rapid AI progress and propose projects that could reduce catastrophic risks on short timelines.", "86 people are listed. A reading requirement gives participants a shared starting point for evaluating possible projects.", "Full. Join the waitlist if you’re an AI Safety SF member working on catastrophic risk. Read at least one linked piece beforehand.", "https://luma.com/aisafety-iq97", "7.2/10", "Consider"),
       ],
     },
     {
       date: "Wednesday, January 6",
       verdict: "Sign up now for AI research or voice prototyping",
-      note: "Choose the research dinner for a discussion of agent evaluations or Deepgram for an evening of building and testing. The programs overlap.",
+      note: "The three programs overlap. Choose the research dinner for agent evaluations, Deepgram for voice prototyping or AWS for deployment demos.",
       events: [
-        card("Bay Area Frontier Research Club #36: Autonomous AI Research", "5:30–8:30 PM PT", "SignalFire, San Francisco", "The Frontier Syndicate", "Researchers from Meta Superintelligence Labs and Patronus AI examine how well agents can run research experiments and how to evaluate their results.", "101 people are listed. Read Mini-Frontier-Lab beforehand. The discussion covers how to test research agents across 29 long-running tasks and when they need human oversight.", "Host approval required. A light dinner starts at 5:30 PM and talks begin at 6:30 PM. Approved guests receive the address and reading material.", "https://luma.com/the-jqj5", "9.2/10", "Sign up now"),
-        card("Retro Gaming with Voice AI", "6:00–9:00 PM PT", "Deepgram Event Hub, 505 Howard St, Suite 100", "Deepgram Developer Relations", "Build a voice-controlled text adventure using speech recognition, an LLM game master and speech synthesis. Demo it to other participants.", "288 people are listed. Deepgram’s developer team hosts a working session where you can compare how other teams handle voice input and game state.", "Registration is open. Bring a laptop for the build and demo.", "https://luma.com/r2wpqpe0", "8.3/10", "Sign up now"),
+        card("Bay Area Frontier Research Club #36: Autonomous AI Research", "5:30–8:30 PM PT", "SignalFire, San Francisco", "The Frontier Syndicate", "Researchers from Meta Superintelligence Labs and Patronus AI examine how well agents can run research experiments and how to evaluate their results.", "110 people are listed. Read Mini-Frontier-Lab beforehand. The discussion covers how to test research agents across 29 long-running tasks and when they need human oversight.", "Host approval required. A light dinner starts at 5:30 PM and talks begin at 6:30 PM. Approved guests receive the address and reading material.", "https://luma.com/the-jqj5", "9.2/10", "Sign up now"),
+        card("Retro Gaming with Voice AI", "6:00–9:00 PM PT", "Deepgram Event Hub, 505 Howard St, Suite 100", "Deepgram Developer Relations", "Build a voice-controlled text adventure using speech recognition, an LLM game master and speech synthesis. Demo it to other participants.", "324 people are listed. Deepgram’s developer team hosts a working session where you can compare how other teams handle voice input and game state.", "Registration is open. Bring a laptop for the build and demo.", "https://luma.com/r2wpqpe0", "8.3/10", "Sign up now"),
+        card("Code, Control & Compliance with monolayer and AWS", "5:00–8:00 PM PT", "AWS Builder Loft, San Francisco", "monolayer and AWS", "Watch five to seven teams demonstrate how they deploy AI in private cloud networks and control where sensitive data goes. Try the tools at the demo stations.", "The hosts expect 100 technical leaders, architects and builders. They list no public headcount. Ask the teams about deployments that failed and how they diagnosed them.", "AWS lists this as a public event. Check availability with the host. Doors open at 5 PM, remarks start at 5:45 PM and demos begin at 6 PM.", "https://builder.aws.com/connect/event/a27785cd-9d06-3c94-9216-d1f738c29c8d", "8.0/10", "Consider"),
       ],
     },
     {
       date: "Thursday, January 7",
-      verdict: "Consider live agent demos in the Mission",
-      note: "The automation meetup has the more technical program. Emergent’s evening for women in AI has a waitlist and a short product demo.",
+      verdict: "Join the waitlist for live agent demos in the Mission",
+      note: "Both events are full. Prioritize the live demos if you want to question builders about how their agents handle real tasks.",
       events: [
-        card("AI Automation Agency Meetup", "7:30–9:00 PM PT", "AI Start Academy, 1769 15th St", "AI START Academy", "Builders run their agents and automations live. The audience can question how each workflow handles a real client task and where it still needs work.", "54 people are listed. The live demos give engineers a chance to inspect the implementation, though many examples come from a business workshop.", "Free registration is open for the in-person demo session. The separate workshop starts at 6 PM.", "https://luma.com/cqxyhby2", "6.9/10", "Consider"),
-        card("DIY Bracelet & Stress Ball Night for Women in AI", "6:00–7:45 PM PT", "San Francisco, address shared upon confirmation", "Emergent", "Emergent hosts a short product demo followed by a craft night for women working in AI and tech.", "The AI app company has 72 people listed. Most of the evening is set aside for crafts and conversation.", "Full. Join the waitlist for a place. The host shares the address with confirmed guests.", "https://luma.com/emergent-3009", "5.7/10", "Not recommended - best available"),
+        card("AI Automation Agency Meetup", "7:30–9:00 PM PT", "AI Start Academy, 1769 15th St", "AI START Academy", "Builders run their agents and automations live. The audience can question how each workflow handles a real client task and where it still needs work.", "60 people are listed. The live demos give engineers a chance to inspect the implementation, though many examples come from a business workshop.", "Full. Join the waitlist for the in-person demos. The separate workshop starts at 6 PM.", "https://luma.com/cqxyhby2", "6.9/10", "Consider"),
+        card("DIY Bracelet & Stress Ball Night for Women in AI", "6:00–7:45 PM PT", "San Francisco, address shared upon confirmation", "Emergent", "Emergent hosts a short product demo followed by a craft night for women working in AI and tech.", "The AI app company has 97 people listed. Most of the evening is set aside for crafts and conversation.", "Full. Join the waitlist for a place. The host shares the address with confirmed guests.", "https://luma.com/emergent-3009", "5.7/10", "Not recommended - best available"),
       ],
     },
     {
@@ -149,6 +138,20 @@ window.plannerData = {
       verdict: "Open night",
       note: "",
       events: [],
+    },
+    {
+      date: "Saturday, January 9",
+      verdict: "Open night",
+      note: "",
+      events: [],
+    },
+    {
+      date: "Sunday, January 10",
+      verdict: "Consider the scientific AI forum if invited",
+      note: "The researcher roundtables are the best fit for a discussion of how biology teams test models and decide which tools to adopt.",
+      events: [
+        card("The Scientific AI Forum: From Biological Models to Research Practice", "5:00–9:00 PM PT", "The Pearl, 601 19th St", "Nebius", "Ask researchers where AI models fail in biological experiments and what evidence would persuade them to adopt a new tool.", "Nebius brings together scientists and enterprise AI teams for moderated roundtables and a discussion of R&D workflows. Attendance is hidden.", "Invitation only. The event guide links to registration, but availability is unverified. Confirm your invitation with Nebius before going.", "https://confs.ai/events/sf/the-scientific-ai-forum-from-biological-models-to-research-practice-jan-2027", "7.8/10", "Consider"),
+      ],
     },
   ],
   profile: {
