@@ -12,9 +12,9 @@ const card = (
 ) => ({ title, time, venue, host, why, signal, notes, link, score, recommendation });
 
 window.plannerData = {
-  checkedAt: "December 27, 2026 at 8:36 AM PT",
-  updatedAt: "December 27, 2026",
-  windowLabel: "December 27, 2026 → January 10, 2027",
+  checkedAt: "December 28, 2026 at 6:50 AM PT",
+  updatedAt: "December 28, 2026",
+  windowLabel: "December 28, 2026 → January 11, 2027",
   featured: [
     {
       title: "Bay Area Frontier Research Club #36: Autonomous AI Research",
@@ -31,20 +31,14 @@ window.plannerData = {
       link: "https://luma.com/r2wpqpe0",
     },
     {
-      title: "The Ageless Brain with Dr. David Eagleman",
-      date: "Tue, Jan 5",
+      title: "Browserbase and exe Developer Meetup",
+      date: "Mon, Jan 11",
       recommendation: "Consider",
-      summary: "David Eagleman discusses brain plasticity and AI at W San Francisco. Arrive at 5 PM for the 6 PM conversation. The private dinner requires a separate ticket.",
-      link: "https://luma.com/theagelessbrain",
+      summary: "Join the waitlist for a 6 PM developer meetup in San Francisco. Browserbase’s Paul Klein will discuss why agents struggle with the web. David Crawshaw from exe will also speak.",
+      link: "https://luma.com/exe-8qza",
     },
   ],
   days: [
-    {
-      date: "Sunday, December 27",
-      verdict: "Open night",
-      note: "",
-      events: [],
-    },
     {
       date: "Monday, December 28",
       verdict: "Consider a working session on formal verification",
@@ -74,7 +68,7 @@ window.plannerData = {
       verdict: "Robots on the runway for New Year’s Eve",
       note: "Request early access for the 8 PM robot runway. General admission starts an hour later.",
       events: [
-        card("SF NYE Robot Show (In-Person)", "7:00 PM early entry, 8:00 PM runway, 9:00 PM party PT", "Paname SF, 523 Broadway", "SF Social Clubs and Robert the Robot", "The hosts are bringing humanoid robots and their teams to a runway show. Early entry gives you a chance to see the machines up close.", "The program features Robert the Robot and local robotics teams. The in-person count is hidden and most of the evening is a party.", "Host approval required for each ticket type. Request early access or a VIP seat to see the runway. The schedule is tentative.", "https://luma.com/f9gnh8jw", "6.3/10", "Not recommended - best available"),
+        card("SF NYE Robot Show (In-Person)", "7:00 PM early entry, 8:00 PM runway, 9:00 PM party PT", "Paname SF, 523 Broadway", "SF Social Clubs and Robert the Robot", "The hosts are bringing humanoid robots and their teams to a runway show. Early entry gives you a chance to see the machines up close.", "The program features Robert the Robot and local robotics teams. The in-person count is hidden and most of the evening is a party.", "The 7 PM tickets require approval and include the runway show. The 9 PM party starts after the runway show. Confirm the tentative schedule when booking.", "https://luma.com/f9gnh8jw", "6.3/10", "Not recommended - best available"),
       ],
     },
     {
@@ -110,8 +104,8 @@ window.plannerData = {
       verdict: "Consider Eagleman’s talk or the AI safety waitlist",
       note: "Eagleman starts at 6 PM. The overlapping session at Mox asks AI Safety SF members to develop projects together.",
       events: [
-        card("The Ageless Brain with Dr. David Eagleman", "5:00 PM arrival, 6:00 PM talk PT", "W San Francisco, 181 3rd St", "Silicon Zombies", "Stanford neuroscientist David Eagleman explores how the brain adapts to new sensory inputs and what distinguishes human cognition from AI.", "173 people are listed. The speaker brings expertise in neural interfaces, though the conversation also covers longevity.", "General admission registration is open. The private dinner at 7:30 PM requires its own ticket and host approval.", "https://luma.com/theagelessbrain", "7.5/10", "Consider"),
-        card("Project-a-thon: Short Timelines", "6:30–8:30 PM PT", "Mox, 1680 Mission St", "AI Safety San Francisco", "Members compare forecasts for rapid AI progress and propose projects that could reduce catastrophic risks on short timelines.", "86 people are listed. A reading requirement gives participants a shared starting point for evaluating possible projects.", "Full. Join the waitlist if you’re an AI Safety SF member working on catastrophic risk. Read at least one linked piece beforehand.", "https://luma.com/aisafety-iq97", "7.2/10", "Consider"),
+        card("The Ageless Brain with Dr. David Eagleman", "5:00 PM arrival, 6:00 PM talk PT", "W San Francisco, 181 3rd St", "Silicon Zombies", "Stanford neuroscientist David Eagleman explores how the brain adapts to new sensory inputs and what distinguishes human cognition from AI.", "180 people are listed. The speaker brings expertise in neural interfaces, though the conversation also covers longevity.", "General admission registration is open. The private dinner at 7:30 PM requires its own ticket and host approval.", "https://luma.com/theagelessbrain", "7.5/10", "Consider"),
+        card("Project-a-thon: Short Timelines", "6:30–8:30 PM PT", "Mox, 1680 Mission St", "AI Safety San Francisco", "Members compare forecasts for rapid AI progress and propose projects that could reduce catastrophic risks on short timelines.", "85 people are listed. A reading requirement gives participants a shared starting point for evaluating possible projects.", "Full. Join the waitlist if you’re an AI Safety SF member working on catastrophic risk. Read at least one linked piece beforehand.", "https://luma.com/aisafety-iq97", "7.2/10", "Consider"),
       ],
     },
     {
@@ -119,8 +113,8 @@ window.plannerData = {
       verdict: "Sign up now for AI research or voice prototyping",
       note: "The three programs overlap. Choose the research dinner for agent evaluations, Deepgram for voice prototyping or AWS for deployment demos.",
       events: [
-        card("Bay Area Frontier Research Club #36: Autonomous AI Research", "5:30–8:30 PM PT", "SignalFire, San Francisco", "The Frontier Syndicate", "Researchers from Meta Superintelligence Labs and Patronus AI examine how well agents can run research experiments and how to evaluate their results.", "110 people are listed. Read Mini-Frontier-Lab beforehand. The discussion covers how to test research agents across 29 long-running tasks and when they need human oversight.", "Host approval required. A light dinner starts at 5:30 PM and talks begin at 6:30 PM. Approved guests receive the address and reading material.", "https://luma.com/the-jqj5", "9.2/10", "Sign up now"),
-        card("Retro Gaming with Voice AI", "6:00–9:00 PM PT", "Deepgram Event Hub, 505 Howard St, Suite 100", "Deepgram Developer Relations", "Build a voice-controlled text adventure using speech recognition, an LLM game master and speech synthesis. Demo it to other participants.", "324 people are listed. Deepgram’s developer team hosts a working session where you can compare how other teams handle voice input and game state.", "Registration is open. Bring a laptop for the build and demo.", "https://luma.com/r2wpqpe0", "8.3/10", "Sign up now"),
+        card("Bay Area Frontier Research Club #36: Autonomous AI Research", "5:30–8:30 PM PT", "SignalFire, San Francisco", "The Frontier Syndicate", "Researchers from Meta Superintelligence Labs and Patronus AI examine how well agents can run research experiments and how to evaluate their results.", "A recent Luma count showed 110 guests. Jiacheng Zhu will present Mini-Frontier-Lab, a test of research agents across 29 tasks. Ask Mariya Vasileva how her team checks the agents’ work.", "Host approval required. A light dinner starts at 5:30 PM and talks begin at 6:30 PM. Approved guests receive the address and reading material.", "https://luma.com/the-jqj5", "9.2/10", "Sign up now"),
+        card("Retro Gaming with Voice AI", "6:00–9:00 PM PT", "Deepgram Event Hub, 505 Howard St, Suite 100", "Deepgram Developer Relations", "Build a voice-controlled text adventure using speech recognition, an LLM game master and speech synthesis. Demo it to other participants.", "361 people are listed. Deepgram’s developer team hosts a working session where you can compare how other teams handle voice input and game state.", "Registration is open. Bring a laptop for the build and demo.", "https://luma.com/r2wpqpe0", "8.3/10", "Sign up now"),
         card("Code, Control & Compliance with monolayer and AWS", "5:00–8:00 PM PT", "AWS Builder Loft, San Francisco", "monolayer and AWS", "Watch five to seven teams demonstrate how they deploy AI in private cloud networks and control where sensitive data goes. Try the tools at the demo stations.", "The hosts expect 100 technical leaders, architects and builders. They list no public headcount. Ask the teams about deployments that failed and how they diagnosed them.", "AWS lists this as a public event. Check availability with the host. Doors open at 5 PM, remarks start at 5:45 PM and demos begin at 6 PM.", "https://builder.aws.com/connect/event/a27785cd-9d06-3c94-9216-d1f738c29c8d", "8.0/10", "Consider"),
       ],
     },
@@ -151,6 +145,15 @@ window.plannerData = {
       note: "The researcher roundtables are the best fit for a discussion of how biology teams test models and decide which tools to adopt.",
       events: [
         card("The Scientific AI Forum: From Biological Models to Research Practice", "5:00–9:00 PM PT", "The Pearl, 601 19th St", "Nebius", "Ask researchers where AI models fail in biological experiments and what evidence would persuade them to adopt a new tool.", "Nebius brings together scientists and enterprise AI teams for moderated roundtables and a discussion of R&D workflows. Attendance is hidden.", "Invitation only. The event guide links to registration, but availability is unverified. Confirm your invitation with Nebius before going.", "https://confs.ai/events/sf/the-scientific-ai-forum-from-biological-models-to-research-practice-jan-2027", "7.8/10", "Consider"),
+      ],
+    },
+    {
+      date: "Monday, January 11",
+      verdict: "Join the developer waitlist and request a salon seat",
+      note: "Both start at 6 PM. Choose Browserbase and exe for agent infrastructure or the salon for live demos of personal AI products.",
+      events: [
+        card("Browserbase and exe Developer Meetup", "6:00–9:00 PM PT", "San Francisco, address shared upon registration", "exe.dev", "Browserbase’s Paul Klein explains why websites are hard for agents to navigate. Ask how his team tests browser tasks when the underlying page changes.", "219 people are listed. The short talks and Q&A with Klein and exe’s David Crawshaw should draw engineers building tools for agents.", "Full. Join the waitlist and wait for a confirmed place before going.", "https://luma.com/exe-8qza", "8.8/10", "Consider"),
+        card("AI in Action: Post-CES Salon on AI Hardware, Personal AI Agents & the Trust Gap", "6:00–9:30 PM PT", "San Francisco, address shared upon approval", "ShineGlobal and Walnut AI", "Watch product teams demo AI hardware and personal agents. Ask what happens when a user revokes an agent’s access midway through a task.", "The panel pairs a hardware founder with a former product manager from Walnut AI. Ask the demo teams how they test privacy controls. Attendance is hidden.", "Host approval required. Apply on Luma. The panel starts at 6:35 PM and live demos begin at 7:20 PM.", "https://luma.com/kfn06u6v", "7.6/10", "Consider"),
       ],
     },
   ],
