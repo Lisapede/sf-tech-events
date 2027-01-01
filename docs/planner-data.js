@@ -12,7 +12,7 @@ const card = (
 ) => ({ title, time, venue, host, why, signal, notes, link, score, recommendation });
 
 window.plannerData = {
-  checkedAt: "January 1, 2027 at 10:35 AM PT",
+  checkedAt: "January 1, 2027 at 10:39 AM PT",
   updatedAt: "January 1, 2027",
   windowLabel: "January 1–15, 2027",
   featured: [
@@ -69,11 +69,10 @@ window.plannerData = {
     },
     {
       date: "Tuesday, January 5",
-      verdict: "Hear Eagleman or join AI Safety SF’s discussion",
-      note: "Eagleman speaks at 6 PM. AI Safety SF members should confirm the meetup date before choosing between the two.",
+      verdict: "Consider Eagleman’s talk on neural interfaces",
+      note: "Arrive at 5 PM for the 6 PM talk. The private dinner requires a separate ticket.",
       events: [
         card("The Ageless Brain with Dr. David Eagleman", "5:00 PM arrival, 6:00 PM talk PT", "W San Francisco, 181 3rd St", "Silicon Zombies", "Stanford neuroscientist David Eagleman explores how the brain adapts to new sensory inputs and what distinguishes human cognition from AI.", "225 people are listed. The speaker brings expertise in neural interfaces, though the conversation also covers longevity.", "General admission registration is open. The private dinner at 7:30 PM requires its own ticket and host approval.", "https://luma.com/theagelessbrain", "7.5/10", "Consider"),
-        card("Meetup: Short Timelines", "6:30–8:30 PM PT", "Mox, 1680 Mission St", "AI Safety San Francisco", "Members compare forecasts for rapid AI progress and propose projects that could reduce catastrophic risks on short timelines.", "194 people are listed. A reading requirement gives participants a shared starting point for evaluating possible projects.", "Registration is open to AI Safety SF members. SFOMO lists January 5 and Confs.ai shows January 6. Confirm on Luma and read one linked piece before going.", "https://luma.com/aisafety-iq97", "7.2/10", "Consider"),
       ],
     },
     {
@@ -88,11 +87,12 @@ window.plannerData = {
     },
     {
       date: "Thursday, January 7",
-      verdict: "Join the waitlist for live agent demos in the Mission",
-      note: "Both events are full. Prioritize the live demos if you want to question builders about how their agents handle real tasks.",
+      verdict: "Discuss AI safety at Mox or waitlist for agent demos",
+      note: "Mox lists the members’ discussion on January 7. Check the date on your registration before going. Both other events are full.",
       events: [
+        card("Meetup: Short Timelines", "6:30–8:30 PM PT", "Mox, 1680 Mission St", "AI Safety San Francisco", "Members compare forecasts for rapid AI progress and propose projects that could reduce catastrophic risks on short timelines.", "194 people are listed. A reading requirement gives participants a shared starting point for evaluating possible projects.", "Registration is open to AI Safety SF members. Mox lists January 7. Other calendars show January 5 or 6. Confirm the date on Luma and read one of the linked pieces before attending.", "https://luma.com/aisafety-iq97", "7.2/10", "Consider"),
         card("AI Automation Agency Meetup", "7:30–9:00 PM PT", "AI Start Academy, 1769 15th St", "AI START Academy", "Builders run their agents and automations live. The audience can question how each workflow handles a real client task and where it still needs work.", "90 people are listed. The live demos give engineers a chance to inspect the implementation, though many examples come from a business workshop.", "Full. Join the waitlist for the in-person demos. The separate workshop starts at 6 PM.", "https://luma.com/cqxyhby2", "6.9/10", "Consider"),
-        card("DIY Bracelet & Stress Ball Night for Women in AI", "6:00–7:45 PM PT", "San Francisco, address shared upon confirmation", "Emergent", "Emergent hosts a short product demo followed by a craft night for women working in AI and tech.", "The AI app company has 110 people listed. Most of the evening is set aside for crafts and conversation.", "Full. Join the waitlist for a place. The host shares the address with confirmed guests.", "https://luma.com/emergent-3009", "5.7/10", "Not recommended - best available"),
+        card("DIY Bracelet & Stress Ball Night for Women in AI", "6:00–7:45 PM PT", "San Francisco, address shared upon confirmation", "Emergent", "Emergent hosts a short product demo followed by a craft night for women working in AI and tech.", "Emergent and Women in AI bring product builders together for a short demo. Most of the evening is for crafts and conversation. The guest count is hidden.", "Full. Join the waitlist for a place. The host shares the address with confirmed guests.", "https://luma.com/emergent-3009", "5.7/10", "Not recommended - best available"),
       ],
     },
     {
@@ -117,12 +117,11 @@ window.plannerData = {
     },
     {
       date: "Monday, January 11",
-      verdict: "Choose a developer talk, a CES demo or clinical AI",
-      note: "The developer meetup is full. Apply to the CES salon for product demos or to the healthcare event for conversations about deploying AI in clinics.",
+      verdict: "Join the developer waitlist or apply for the CES salon",
+      note: "Both start at 6 PM. Choose Browserbase and exe for browser automation or the salon for live demos of personal agents.",
       events: [
         card("Browserbase and exe Developer Meetup", "6:00–9:00 PM PT", "San Francisco, address shared upon registration", "exe.dev", "Browserbase’s Paul Klein explains why websites are hard for agents to navigate. Ask how his team tests browser tasks when the underlying page changes.", "232 people are listed. The short talks and Q&A with Klein and exe’s David Crawshaw should draw engineers building tools for agents.", "Full. Join the waitlist and wait for a confirmed place before going.", "https://luma.com/exe-8qza", "8.8/10", "Consider"),
         card("AI in Action: Post-CES Salon on AI Hardware, Personal AI Agents & the Trust Gap", "6:00–9:30 PM PT", "San Francisco, address shared upon approval", "ShineGlobal and Walnut AI", "Watch product teams demo AI hardware and personal agents. Ask what happens when a user revokes an agent’s access midway through a task.", "The panel pairs a hardware founder with a former product manager from Walnut AI. Ask the demo teams how they test privacy controls. Attendance is hidden.", "Host approval required. Apply on Luma. The panel starts at 6:35 PM and live demos begin at 7:20 PM.", "https://luma.com/kfn06u6v", "7.6/10", "Consider"),
-        card("The AI Digital Health Stack at JPM", "5:00–9:00 PM PT", "House of AI, 40 Boardman Pl", "Mito, Asteroid, Knowtex and Junction", "Ask teams deploying clinical AI how they connect records, lab results and wearable data when a hospital lacks an API.", "481 people are listed. The four hosts work on distinct parts of clinical software. The evening centers on conversation with health system operators and builders.", "Apply for host approval. Expect an industry reception with clinicians, executives and investors.", "https://luma.com/jpmhealth2027", "7.2/10", "Consider"),
       ],
     },
     {
@@ -160,7 +159,7 @@ window.plannerData = {
       verdict: "Compare notes on shipping code with agents",
       note: "Bring one example of a review or testing task your team tried to hand off to an agent.",
       events: [
-        card("Software Factories: Who Still Writes the Code?", "5:00–8:30 PM PT", "Near Oracle Park, San Francisco", "Anurag Verma", "Compare which coding tasks teams trust agents to complete and where engineers still intervene. The group will discuss Devin, Factory and other coding tools.", "The host selects a small group of engineers and engineering leads to share specific examples of adoption and failure. Attendance is hidden.", "Request approval for the small group. Debate starts at 5:45 PM and networking at 7:30 PM. Bring your own food and drinks.", "https://luma.com/1cq2y6h6", "8.1/10", "Consider"),
+        card("Software Factories: Who Still Writes the Code?", "5:00–8:30 PM PT", "Near Oracle Park, San Francisco", "Anurag Verma", "Compare which coding tasks teams trust agents to complete and where engineers still intervene. The group will discuss Devin, Factory and other coding tools.", "Engineers and engineering leads will share examples of tasks they delegated to agents and what went wrong. The host hides the attendee count.", "Four spots remained at the last check. Request approval on Luma. Debate starts at 5:45 PM and networking at 7:30 PM. Bring your own food and drinks.", "https://luma.com/1cq2y6h6", "8.1/10", "Consider"),
       ],
     },
   ],
